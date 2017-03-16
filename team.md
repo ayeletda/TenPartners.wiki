@@ -13,7 +13,7 @@
 <img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 5 women, our age range is 23, we are in different marital status, Racheli married + child, Adva married and Ayelet, Avia and Hadas are bachelor.
 
 ## Client
 
