@@ -14,7 +14,10 @@
 
 ## Team Diversity
 We are 5 women, our age range is 23, we are in different marital status: married + child, married and bachelors.
+In addition we learned in different educational institutions: religious, secular and integrated.
+We have a different Hobbies.
 
+:
 ## Client
 
 ### Other stakeholders in the project
