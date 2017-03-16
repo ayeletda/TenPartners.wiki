@@ -9,6 +9,16 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
+[Our Calendar](https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23FFFFFF&amp;src=1eebuer8avc107onpthqe2gjdg%40group.calendar.google.com&amp;color=%2323164E&amp;ctz=Asia%2FJerusalem)  - A common calendar updated by any staff member. 
+
+#### Main assignments:
+
+|   | Assignments| Estimated Duration |
+|---|------------|-----------|
+| 1 | Prototype | weeks |
+| 2 |  | weeks |
+| 3 |  | weeks |
+
 ### Risk Management
 
 |   | Risk | Severity | Response |
