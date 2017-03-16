@@ -30,7 +30,7 @@ TenPartners
 0. C
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+We discuss development at our [gitter channel](https://gitter.im/jce-il/TenPatpartners/repo)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 
