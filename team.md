@@ -6,7 +6,7 @@
 <a href="https://github.com/Avia-Cheriker">
 <img src="https://avatars3.githubusercontent.com/u/26038403?v=3&s=400" alt="Avia" width="100" height="100">
 <a href="https://github.com/ayeletda">
-<img src="" alt="Ayelet" width="100" height="100">
+<img src="https://avatars3.githubusercontent.com/u/26063884?v=3&s=400" alt="Ayelet" width="100" height="100">
 <a href="https://github.com/Hadas135">
 <img src="https://avatars3.githubusercontent.com/u/26040970?v=3&s=400" alt="Hadas" width="100" height="100">
 <a href="https://github.com/rachelies">
