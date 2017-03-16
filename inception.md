@@ -5,7 +5,19 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.
+0.Design form of requests for certain events for the Jewish community.
+
+1.Creating chat for every 10 Jewish community contributors  by a certain event.
+
+2.Data retention of every 10 Jewish community contributors  in every city in database.
+
+3.Data retention of certain events for the Jewish community in database.
+
+4.Time management for a particular event-
+The amount of time budgeted to close the event should be determined
+
+5.Setting up a staff member that takes responsibility on the event as director of the event.
+ 
 
 ### Initial Planning
 
