@@ -26,11 +26,31 @@ The amount of time budgeted to close the event should be determined
 
 #### Main assignments:
 
-| # | Assignment | Estimated Duration |
+1. Requirements- This step includes a meeting with the client and writing a primary detailed requirements' document and test cases.
+Estimated Duration- 1 week.
+
+2. Prototype- This step includes producing a prototype, afterwards a meeting with the client and if required- writing an updated requirements' document.
+Estimated Duration- 2-3 weeks.
+
+3. Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines
+Estimated Duration- 1-2 weeks.
+
+4. - 
+Estimated Duration- 4-5 weeks.
+
+5. - 
+Estimated Duration-  weeks.
+
+
+After/ During each step, we make tests.
+
+
+#### Meetings with Ben
+
+| # | Assignment |  |
 |---|------------|-----------|
 | 1 | Prototype | weeks |
 | 2 |  | weeks |
-| 3 |  | weeks |
 
 
 ### Risk Management
