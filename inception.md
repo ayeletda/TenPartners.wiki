@@ -25,7 +25,7 @@ The amount of time budgeted to close the event should be determined
 
 #### Main assignments:
 
-| # | Kind of risk | Risk | Probability | Severity
+| # | Assignment | Estimated Duration |
 |---|------------|-----------|
 | 1 | Prototype | weeks |
 | 2 |  | weeks |
