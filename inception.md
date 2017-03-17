@@ -23,6 +23,7 @@ The amount of time budgeted to close the event should be determined
 
 [Our Calendar](https://calendar.google.com/calendar/embed?height=600&amp;wkst=1&amp;bgcolor=%23FFFFFF&amp;src=1eebuer8avc107onpthqe2gjdg%40group.calendar.google.com&amp;color=%2323164E&amp;ctz=Asia%2FJerusalem)  - A common calendar updated by any staff member. 
 
+
 #### Main assignments:
 
 | # | Assignment | Estimated Duration |
@@ -31,10 +32,11 @@ The amount of time budgeted to close the event should be determined
 | 2 |  | weeks |
 | 3 |  | weeks |
 
+
 ### Risk Management
 
-| # | risk's type | Risk | Probability | Severity | Weight (Probability * Severity) | Treatment / Prevention plan |
-|---|-----------|-----------------|-------------|----------|-------------------|-----------------------------------------------------------------------------|
+| # | risk's type | Risk | Probability   (P) | Severity   (S) | Weight (P*S) | Treatment / Prevention plan |
+|---|----------|---------------|-----------|----------|-----------|-----------------------------------------------------------------------------|
 | 1 | Resources | project's budgeted resources (like money) are not enough. |    2 | 5 | 10 | Making a ballpark for the project and preparing contingency plans in case that it reduced. |
 | 2 | Requirement | The application doesn't meet the customer's requirements. | 4 | 5 | 20 | Showing a prototype to the client for reduction and prevention surprises. |
 | 3 | Requirement | The customer change requirements. | 1 | 4 | 4 | Showing a prototype to the client for reduction and prevention surprises. |
@@ -45,6 +47,7 @@ The amount of time budgeted to close the event should be determined
 | 8 | Development | The application doesn't handle with the load. | 3 | 4 | 12 | Finding out the maximum number of users that the client wants to be online simultaneously and taking a large measure of expected. |
 | 9 | Development | Lack of knowledge in software so that we can't implement features. | 5 | 5 | 25 | Reading online materials and consultations with experienced people. |
 | 10 | Development | Unfamiliarity with the development environment. | 3 | 3 | 9 | Reading online materials and consultations with experienced people. |
+
 
 ## Development
 
