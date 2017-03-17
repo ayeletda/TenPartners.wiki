@@ -5,18 +5,18 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.Design form of requests for certain events for the Jewish community.
+0. Design form of requests for certain events for the Jewish community.
 
-1.Creating chat for every 10 Jewish community contributors  by a certain event.
+1. Creating chat for every 10 Jewish community contributors  by a certain event.
 
-2.Data retention of every 10 Jewish community contributors  in every city in database.
+2. Data retention of every 10 Jewish community contributors  in every city in database.
 
-3.Data retention of certain events for the Jewish community in database.
+3. Data retention of certain events for the Jewish community in database.
 
-4.Time management for a particular event-
+4. Time management for a particular event-
 The amount of time budgeted to close the event should be determined
 
-5.Setting up a staff member that takes responsibility on the event as director of the event.
+5. Setting up a staff member that takes responsibility on the event as director of the event.
  
 
 ### Initial Planning
@@ -25,7 +25,7 @@ The amount of time budgeted to close the event should be determined
 
 #### Main assignments:
 
-|   | Assignments| Estimated Duration |
+| # | Kind of risk | Risk | Probability | Severity
 |---|------------|-----------|
 | 1 | Prototype | weeks |
 | 2 |  | weeks |
@@ -33,11 +33,11 @@ The amount of time budgeted to close the event should be determined
 
 ### Risk Management
 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| # | Kind of risk | Risk | Probability | Severity | Weight (Probability * Severity) | Treatment / Prevention  plan |
+|---|--------------|------|-------------|----------|---------------------------------|------------------------------|
+| 1 | Resources | Mocatvim project resources (like money) are not enough. | 2 | 5 | 10 | Making a ballpark for the project and preparing contingency plans in case that it reduced. |
+| 2 | Requirement | The application doesn't meet the customer's requirements. | 4 | 5 | 20 | Showing a prototype to the client for reduction and prevention surprises. |
+| 3 | Requirement | The customer change requirements | 1 | 4 | 4 | Showing a prototype to the client for reduction and prevention surprises. |
 
 ## Development
 
