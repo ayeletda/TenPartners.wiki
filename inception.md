@@ -53,14 +53,15 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 **Estimated Duration: 7-8 weeks.**
 
 5. Testings - This step includes testing the application, perhaps also letting people to try it.
-**Estimated Duration: 2-3 weeks.**
+**Estimated Duration: 1-2 weeks.**
 
-6. Changes - If necessary, making some changes in the application according to the conclusions of the testing step.
+6. Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new tesrings.
 **Estimated Duration: 1-2 weeks.**
 
 - During each step, we make tests.
 - There might be some unexpected meetings with the client.
 - Updates will be added to the common calendar and to the following table.
+- The time that we estimate for finishing the project is shorter than the time that we got for it.
 
 #### Working Status
 
