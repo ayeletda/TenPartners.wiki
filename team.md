@@ -25,7 +25,7 @@ Our product was designed for TenPartners
 
 ## Team Values
 
-1. Quality Development - developing appropriate app, that would be work, easy to use, and with perfect design.
+1. Quality Development - Developing appropriate app, that would be work, easy to use, and with perfect design.
 2. Responsibility - Every member of the group needs to be responsible for The success of the project. Any task would be finished until the deadline, as part of scheduling.
 3. Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded. Every member of the group will support and help the other members to reach the project's goal.
 
