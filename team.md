@@ -2,7 +2,7 @@
 
 ## Team Members
 <a href="https://github.com/advaav">
-<img src="https://avatars3.githubusercontent.com/u/26079715?v=3&u=cee6833134ff655debb29bc4b70559b9b46c5e33&s=400" alt="Adva" width="100" height="100">
+<img src="https://avatars2.githubusercontent.com/u/26079715?v=3&u=eb16402a616167168b29a60f48d2427068e28206&s=400" alt="Adva" width="100" height="100">
 <a href="https://github.com/Avia-Cheriker">
 <img src="https://avatars3.githubusercontent.com/u/26038403?v=3&s=400" alt="Avia" width="100" height="100">
 <a href="https://github.com/ayeletda">
