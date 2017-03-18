@@ -17,10 +17,10 @@ Click on a picture to enter the github profile
 
 
 ## Team Diversity
-Our team contains 5 women all of us Jerusalem students, our age range is 21 - 23, we are in different marital status: married + child, married and bachelors.
+Our team contains 5 women, all of us Jerusalem students, our age range is 21 - 23 and we are in different marital status: married + child, married and bachelors.
 In addition we studied at different high school: religious, secular and integrated.
-than some of us served in the IDS and the rest did alternative civilian service.
-each one of us has different interests and hobbies.
+Then some of us served in the IDS and the rest did alternative civilian service.
+Each one of us has different interests and hobbies.
 
 ## Client
 Our product was designed for TenPartners
