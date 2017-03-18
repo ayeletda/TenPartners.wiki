@@ -1,8 +1,8 @@
 # Project Inception / Planning Page
 
 ### Process
-Our developing method is a combination between the waterfall-model and scrum. The project's steps will be executed by the waterfall method while the implementation will be executed by scrum.
-Our developing method is Combines Waterfall-model and Agile.
+Our developing method is a combination between the waterfall-model and scrum.
+The project's steps will be executed by the waterfall method while the implementation will be executed by scrum.
 In the first step we gather and understand exactly what the customer wants from the system and make requirements document.
 In the second step we plan the system and its performance by creating a prototype.
 The development process itself consists of sprints. Duration of each sprint is two-three weeks. All sprint incluses mini product development so every sprint do a little from the beginning to the end.
@@ -98,7 +98,9 @@ Angular2
 
 ### Deployment
 
-This project will by distributed via Firebase and https://www.heroku.com/
+This project will by distributed via:
+1. Firebase
+2. https://www.heroku.com/
 
 ### Code Sharing
 
