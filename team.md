@@ -2,7 +2,7 @@
 
 ## Team Members
 
-Click on picture to enter github profile
+Click on a picture to enter the github profile
 
 <a href="https://github.com/advaav">
 <img src="https://avatars2.githubusercontent.com/u/26079715?v=3&u=eb16402a616167168b29a60f48d2427068e28206&s=400" alt="Adva" width="100" height="100">
