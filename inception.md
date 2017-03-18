@@ -27,30 +27,32 @@ The amount of time budgeted to close the event should be determined
 #### Main assignments:
 
 1. Requirements- This step includes a meeting with the client and writing a primary detailed requirements' document and test cases.
-Estimated Duration- 1 week.
+**Estimated Duration: 1 week.**
 
 2. Prototype- This step includes producing a prototype, afterwards a meeting with the client and if required- writing an updated requirements' document.
-Estimated Duration- 2-3 weeks.
+**Estimated Duration: 2-3 weeks.**
 
-3. Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines
-Estimated Duration- 1-2 weeks.
+3. Planning- This step includes breaking the whole project into small tasks and planning the schedule, including setting deadlines for each task.
+**Estimated Duration: 1-2 weeks.**
 
-4. - 
-Estimated Duration- 4-5 weeks.
+4. Implementation- This step will be divided to 2-3 sprints, while in the end of a sprint we have a working application.
+Every sprint starts by creating tasks and dividing them among the staff members, continues by working on the task and testing the application, and is ended with a meeting with the client (if necessary).
+**Estimated Duration: 7-8 weeks.**
 
-5. - 
-Estimated Duration-  weeks.
+5. Testings and Changes- This step includes testing the application, perhaps also letting people to try it and then, if necessary, making some changes in it.
+**Estimated Duration: 2-3 weeks.**
 
+- During each step, we make tests.
+- There might be some unexpected meetings with the client.
+- Updates will be added to the common calendar and to the following table.
 
-After/ During each step, we make tests.
+#### Working Status
 
-
-#### Meetings with Ben
-
-| # | Assignment |  |
-|---|------------|-----------|
-| 1 | Prototype | weeks |
-| 2 |  | weeks |
+| # | Type | Date | In Process / Done |
+|---|------------|------------|-------|
+| 1 | Meeting with Ben | 16.3.17 | Done |
+| 2 | Requirements | 25.3.17 | In process |
+| 3 | Prototype |  |  |
 
 
 ### Risk Management
