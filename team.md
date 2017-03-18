@@ -10,11 +10,11 @@
 <a href="https://github.com/Hadas135">
 <img src="https://avatars3.githubusercontent.com/u/26040970?v=3&s=400" alt="Hadas" width="100" height="100">
 <a href="https://github.com/rachelies">
-<img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup>1</sup>
+<img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup></sup>
 
 ## Team Diversity
 We are 5 women, our age range is 23, we are in different marital status: married + child, married and bachelors.
-In addition we learned in different educational institutions: religious, secular and integrated.
+In addition we studied at different high school: religious, secular and integrated.
 We have different Hobbies.
 
 ## Client
