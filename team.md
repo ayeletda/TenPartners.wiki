@@ -12,7 +12,7 @@
 <a href="https://github.com/rachelies">
 <img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup></sup>
 
-Click on picture to enter our github profile
+<>Click on picture to enter our github profile
 
 
 ## Team Diversity
