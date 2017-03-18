@@ -2,6 +2,7 @@
 
 ### Process
 Our developing method is a combination between the waterfall-model and scrum.
+
 The project's steps will be executed by the waterfall method while the implementation will be executed by scrum.
 In the first step we gather and understand exactly what the customer wants from the system and make requirements document.
 In the second step we plan the system and its performance by creating a prototype.
