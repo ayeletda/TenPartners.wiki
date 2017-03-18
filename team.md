@@ -12,6 +12,9 @@
 <a href="https://github.com/rachelies">
 <img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup></sup>
 
+Click on picture to enter our github profile
+
+
 ## Team Diversity
 Our team contains 5 women all of us Jerusalem students, our age range is 21 - 23, we are in different marital status: married + child, married and bachelors.
 In addition we studied at different high school: religious, secular and integrated.
