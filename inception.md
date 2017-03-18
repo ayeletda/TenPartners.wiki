@@ -58,7 +58,7 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 ### Risk Management
 
 | # | Risk's type | Risk | Probability   (P) | Severity   (S) | Weight (P*S) | Treatment / Prevention plan |
-|---|------|------|------|--------|---------|--------------------------------------------------------------------|
+|---|----------|---------------|-----------|----------|-----------|---------------------------------------------------|
 | 1 | Resources | project's budgeted resources (like money) are not enough. |    2 | 5 | 10 | Making a ballpark for the project and preparing contingency plans in case that it reduced. |
 | 2 | Requirement | The application doesn't meet the customer's requirements. | 4 | 5 | 20 | Showing a prototype to the client for reduction and prevention surprises. |
 | 3 | Requirement | The customer change requirements. | 1 | 4 | 4 | Showing a prototype to the client for reduction and prevention surprises. |
@@ -93,7 +93,7 @@ We are going to use GitHub hosted git repository in order to share our applicati
 
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+
 
 ### Testing Strategy
 
