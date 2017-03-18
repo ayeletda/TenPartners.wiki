@@ -13,7 +13,7 @@
 <img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup></sup>
 
 ## Team Diversity
-We are 5 women, our age range is 23, we are in different marital status: married + child, married and bachelors.
+Our team contains 4 young women Jerusalem students, our age range is 23, we are in different marital status: married + child, married and bachelors.
 In addition we studied at different high school: religious, secular and integrated.
 We have different Hobbies.
 
