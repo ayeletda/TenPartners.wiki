@@ -1,15 +1,28 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+Our developing method is Combines Waterfall-model and Agile.
+The first two steps and the testing step executed on the waterfall method while the rest of the steps (steps of implementation) are performed using Agile.
+In the first step we gather and understand exactly what the customer wants from the system and make requirements document.
+In the second step we plan the system and its performance by creating a Prototype.
+
+Detail about this in "Main assignments".
+
+The reasons for this development method are:
+1. Customer requirements are clear in advance.
+2. People and the communication are more important to us than processes and tools.
+3. Working software is more important to us than full documentation.
+4. Cooperation with the customer is more important to us than contracts and negotiations.
+5. Rapid response to change is more important to us than following a detailed plan.
+
 
 ### Initial Feature List
 
 0. Design form of requests for certain events for the Jewish community.
 
-1. Creating chat for every 10 Jewish community contributors  by a certain event.
+1. Creating chat for every 10 Jewish community contributors by a certain event.
 
-2. Data retention of every 10 Jewish community contributors  in every city in database.
+2. Data retention of every 10 Jewish community contributors in every city in database.
 
 3. Data retention of certain events for the Jewish community in database.
 
@@ -39,8 +52,11 @@ The amount of time budgeted to close the event should be determined
 Every sprint starts by creating tasks and dividing them among the staff members, continues by working on the task and testing the application, and is ended with a meeting with the client (if necessary).
 **Estimated Duration: 7-8 weeks.**
 
-5. Testings and Changes- This step includes testing the application, perhaps also letting people to try it and then, if necessary, making some changes in it.
+5. Testings - This step includes testing the application, perhaps also letting people to try it.
 **Estimated Duration: 2-3 weeks.**
+
+6. Changes - If necessary, making some changes in the application according to the conclusions of the testing step.
+**Estimated Duration: 1-2 weeks.**
 
 - During each step, we make tests.
 - There might be some unexpected meetings with the client.
@@ -70,8 +86,12 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 | 9 | Development | Lack of knowledge in software so that we can't implement features. | 5 | 5 | 25 | Reading online materials and consultations with experienced people. |
 | 10 | Development | Unfamiliarity with the development environment. | 3 | 3 | 9 | Reading online materials and consultations with experienced people. |
 
+### Basic Architecture
 
-## Development
+1. General Use-Case
+![General Use-Case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN-1.png)
+
+### Development
 
 We are going to develop the application using HTML for the structure, CSS for the design of the app, JavaScript for the functionality, use Angular an MVC JavaScript library for Client Side and Firebase a web application platform with tools and infrastructure designed that will help us build high-quality app. Also we need to keep the data of the application in a database.
 
@@ -79,20 +99,9 @@ We are going to develop the application using HTML for the structure, CSS for th
 
 This project will by distributed via Firebase. 
 
-## Share Code
+## Code Sharing
 
 We are going to use GitHub hosted git repository in order to share our application code. 
-
-### Tools
-
-### Deployment
-
-### Version Control
-
-### Coding Convention
-
-### Initial Architecture
-
 
 
 ### Testing Strategy
