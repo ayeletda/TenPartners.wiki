@@ -1,6 +1,9 @@
 # Team Page
 
 ## Team Members
+
+Click on picture to enter our github profile
+
 <a href="https://github.com/advaav">
 <img src="https://avatars2.githubusercontent.com/u/26079715?v=3&u=eb16402a616167168b29a60f48d2427068e28206&s=400" alt="Adva" width="100" height="100">
 <a href="https://github.com/Avia-Cheriker">
@@ -11,8 +14,6 @@
 <img src="https://avatars3.githubusercontent.com/u/26040970?v=3&s=400" alt="Hadas" width="100" height="100">
 <a href="https://github.com/rachelies">
 <img src="https://avatars2.githubusercontent.com/u/22179738?v=3&s=400" alt="Racheli" width="100" height="100"><sup></sup>
-
-<>Click on picture to enter our github profile
 
 
 ## Team Diversity
