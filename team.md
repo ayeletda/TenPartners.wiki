@@ -25,10 +25,9 @@ Our product was designed for TenPartners
 
 ## Team Values
 
-1. Perfectionism - Our main goal is developing appropriate app, that would be easy to use, and with perfect design.
-2. Responsibility - Any task would be finished until the deadline, as part of good scheduling.
-3. Communication - Good communication with the organisation's contact, so we could meet their requirements.
-4. Support - Every member of the group needs to support and help the other members to reach the project's goal.
+1. Quality Development - developing appropriate app, that would be work, easy to use, and with perfect design.
+2. Responsibility - Every member of the group needs to be responsible for The success of the project. Any task would be finished until the deadline, as part of scheduling.
+3. Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded. Every member of the group will support and help the other members to reach the project's goal.
 
 ## Team Communication
 Check our [gitter channel](https://gitter.im/jce-il/TenPartners/repo)
