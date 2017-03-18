@@ -1,11 +1,12 @@
 # Project Inception / Planning Page
 
 ### Process
+Our developing method is a combination between the waterfall-model and scrum. The project's steps will be executed by the waterfall method while the implementation will be executed by scrum.
 Our developing method is Combines Waterfall-model and Agile.
-The first two steps and the testing step executed on the waterfall method while the rest of the steps (steps of implementation) are performed using Agile.
 In the first step we gather and understand exactly what the customer wants from the system and make requirements document.
-In the second step we plan the system and its performance by creating a Prototype.
-
+In the second step we plan the system and its performance by creating a prototype.
+The development process itself consists of sprints. Duration of each sprint is two-three weeks. All sprint incluses mini product development so every sprint do a little from the beginning to the end.
+Every sprint includes: requirements, planning, implementation, tests, launching of the product to the customer. Every two-three weeks we should show something.
 Detail about this in "Main assignments".
 
 The reasons for this development method are:
@@ -14,6 +15,8 @@ The reasons for this development method are:
 3. Working software is more important to us than full documentation.
 4. Cooperation with the customer is more important to us than contracts and negotiations.
 5. Rapid response to change is more important to us than following a detailed plan.
+6. Our team is diverse.
+7. Our team work teamwork so that everyone will do anything.
 
 
 ### Initial Feature List
@@ -87,6 +90,24 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 | 9 | Development | Lack of knowledge in software so that we can't implement features. | 5 | 5 | 25 | Reading online materials and consultations with experienced people. |
 | 10 | Development | Unfamiliarity with the development environment. | 3 | 3 | 9 | Reading online materials and consultations with experienced people. |
 
+## Development
+
+### Tools
+
+Angular2
+
+### Deployment
+
+This project will by distributed via Firebase and https://www.heroku.com/
+
+### Code Sharing
+
+We are going to use GitHub hosted git repository in order to share our application code. 
+
+### Coding Convention
+
+https://github.com/airbnb/javascript
+
 ### Basic Architecture
 
 1. General Use-Case
@@ -95,15 +116,6 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 ### Development
 
 We are going to develop the application using HTML for the structure, CSS for the design of the app, JavaScript for the functionality, use Angular an MVC JavaScript library for Client Side and Firebase a web application platform with tools and infrastructure designed that will help us build high-quality app. Also we need to keep the data of the application in a database.
-
-## Product distribution
-
-This project will by distributed via Firebase. 
-
-## Code Sharing
-
-We are going to use GitHub hosted git repository in order to share our application code. 
-
 
 ### Testing Strategy
 
