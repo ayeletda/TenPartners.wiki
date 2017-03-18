@@ -15,7 +15,7 @@
 ## Team Diversity
 Our team contains 4 young women Jerusalem students, our age range is 23, we are in different marital status: married + child, married and bachelors.
 In addition we studied at different high school: religious, secular and integrated.
-We have different Hobbies.
+And we have different Hobbies.
 
 ## Client
 Our product was designed for TenPartners
@@ -25,9 +25,10 @@ Our product was designed for TenPartners
 
 ## Team Values
 
-As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities. Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team. Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers or via our company e-mail listed below.
-
-
+1. Perfectionism - Our main goal is developing appropriate app, that would be easy to use, and with perfect design.
+2. Responsibility - Any task would be finished until the deadline, as part of good scheduling.
+3. Communication - Good communication with the organisation's contact, so we could meet their requirements.
+4. Support - Every member of the group needs to support and help the other members to reach the project's goal.
 
 ## Team Communication
 Check our [gitter channel](https://gitter.im/jce-il/TenPartners/repo)
