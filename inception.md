@@ -115,6 +115,8 @@ https://github.com/airbnb/javascript
 
 1. General Use-Case
 ![General Use-Case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN-1.png)
+2. state diagram 1
+http://www.siz.co.il/my.php?i=3dqe2n5m5yyy.png
 
 ### Development
 
