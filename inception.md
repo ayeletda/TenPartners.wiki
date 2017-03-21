@@ -73,7 +73,8 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 |---|------------|------------|-------|
 | 1 | Meeting with Ben | 16.3.17 | Done |
 | 2 | Requirements | 25.3.17 | In process |
-| 3 | Prototype |  |  |
+| 3 | Showing the SRS in the class | 26.3.17 |  |
+| 4 | Prototype |  |  |
 
 
 ### Risk Management
