@@ -114,16 +114,24 @@ https://github.com/airbnb/javascript
 
 ### Basic Architecture
 
-1. General Use-Case
+1. General Use-Case:
 ![General Use-Case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN-1.png)
-2. state diagram 1
+2. state diagram 1:
 http://www.siz.co.il/my.php?i=3dqe2n5m5yyy.png
-3. state diagram 2
+3. state diagram 2:
 https://srv214.gif.co.il/images/4570622.png
-4. state diagram 3
+4. state diagram 3:
 https://srv214.gif.co.il/images/997543.png
-5. state diagram 4
+5. state diagram 4:
 https://srv214.gif.co.il/images/2574914.png
+6. state diagram 5:
+https://srv214.gif.co.il/images/502935.png
+7. state diagram 6:
+https://srv214.gif.co.il/images/3863846.png
+8. state diagram 7:
+https://srv214.gif.co.il/images/2962997.png
+9. state diagrams 8+9:
+https://srv214.gif.co.il/images/2345828_9.png
 
 ### Development
 
