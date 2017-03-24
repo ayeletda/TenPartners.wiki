@@ -35,43 +35,41 @@
 
 ## Table of Contents
 
-# מה עדיף- עם מעוינים בכולם או בלי כלום? היד שמצביעה בכל מקרה שם..
+[**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#Introduction)
 
-:point_right: [**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#Introduction)
+:point_right: [Goal](https://github.com/ayeletda/TenPartners/wiki/srs#Goal)
 
-[Goal](https://github.com/ayeletda/TenPartners/wiki/srs#Goal)
+:point_right: [Scope](https://github.com/ayeletda/TenPartners/wiki/srs#Scope)
 
-[Scope](https://github.com/ayeletda/TenPartners/wiki/srs#Scope)
+:point_right: [Glossary](https://github.com/ayeletda/TenPartners/wiki/srs#glossary)
 
-[Glossary](https://github.com/ayeletda/TenPartners/wiki/srs#glossary)
+:point_right: [Overview](https://github.com/ayeletda/TenPartners/wiki/srs#Overview)
 
-[Overview](https://github.com/ayeletda/TenPartners/wiki/srs#Overview)
+[**Use cases**](https://github.com/ayeletda/TenPartners/wiki/srs#Use-cases)
 
-:point_right: [**Use cases**](https://github.com/ayeletda/TenPartners/wiki/srs#Use-cases)
+:point_right: [Actor & Stakeholer Table](https://github.com/ayeletda/TenPartners/wiki/srs#actor--stakeholer-table)
 
-:small_orange_diamond: [Actor & Stakeholer Table](https://github.com/ayeletda/TenPartners/wiki/srs#actor--stakeholer-table)
+:point_right: [Main Use-case Diagram](https://github.com/ayeletda/TenPartners/wiki/srs#main-use-case-diagram)
 
-:small_orange_diamond: [Main Use-case Diagram](https://github.com/ayeletda/TenPartners/wiki/srs#main-use-case-diagram)
+:point_right: [UC1](https://github.com/ayeletda/TenPartners/wiki/srs#UC1)
 
-:small_orange_diamond: [UC1](https://github.com/ayeletda/TenPartners/wiki/srs#UC1)
+:point_right: [UC2](https://github.com/ayeletda/TenPartners/wiki/srs#UC2)
 
-:small_orange_diamond: [UC2](https://github.com/ayeletda/TenPartners/wiki/srs#UC2)
+[**User Stories**](https://github.com/ayeletda/TenPartners/wiki/srs#user-stories)
 
-:point_right: [**User Stories**](https://github.com/ayeletda/TenPartners/wiki/srs#user-stories)
+[**Environmental Requirements**](https://github.com/ayeletda/TenPartners/wiki/srs#environmental-requirements)
 
-:point_right: [**Environmental Requirements**](https://github.com/ayeletda/TenPartners/wiki/srs#environmental-requirements)
+:point_right: [Software Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Software-Requirements)
 
-:small_orange_diamond: [Software Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Software-Requirements)
+:point_right: [Hardware Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Hardware-Requirements)
 
-:small_orange_diamond: [Hardware Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Hardware-Requirements)
+:point_right: [Additional Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Additional-Requirements)
 
-:small_orange_diamond: [Additional Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Additional-Requirements)
+:point_right: [Other / Non-functioanl Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#other--non-functioanl-requirements)
 
-:small_orange_diamond: [Other / Non-functioanl Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#other--non-functioanl-requirements)
+:point_right: [User Interface Prototype](https://github.com/ayeletda/TenPartners/wiki/srs#user-interface-prototype)
 
-:small_orange_diamond: [User Interface Prototype](https://github.com/ayeletda/TenPartners/wiki/srs#user-interface-prototype)
-
-:point_right: [**Requirements Table**](https://github.com/ayeletda/TenPartners/wiki/srs#requirements-table)
+[**Requirements Table**](https://github.com/ayeletda/TenPartners/wiki/srs#requirements-table)
 
 
 ## Introduction
