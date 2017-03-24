@@ -1,6 +1,5 @@
 # SRS - Software Requirements Specification 📁 
-
-
+# כנראה נצטרך למחוק
 ### Prototype & Risk Status 
 
 ###  [[SRS-Review-Summary]]
@@ -8,6 +7,7 @@
 ## Optional: SRS External Document: 
 [link](./se-proj03-srs-template.docx)
 
+# עד פה
 ## Project Information
 
 🔹 Name: TenPartners
@@ -26,6 +26,8 @@
 
 ### Related Documents
 
+# להשלים פה קישורים לקבצים אם צריך
+
 ▫️ 
 
 ▫️ 
@@ -36,13 +38,13 @@
 
 :point_right: [**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#Introduction)
 
-:small_orange_diamond: [Goal](https://github.com/ayeletda/TenPartners/wiki/srs#Goal)
+[Goal](https://github.com/ayeletda/TenPartners/wiki/srs#Goal)
 
-:small_orange_diamond: [Scope](https://github.com/ayeletda/TenPartners/wiki/srs#Scope)
+[Scope](https://github.com/ayeletda/TenPartners/wiki/srs#Scope)
 
-:small_orange_diamond: [Glossary](https://github.com/ayeletda/TenPartners/wiki/srs#glossary)
+[Glossary](https://github.com/ayeletda/TenPartners/wiki/srs#glossary)
 
-:small_orange_diamond: [Overview](https://github.com/ayeletda/TenPartners/wiki/srs#Overview)
+[Overview](https://github.com/ayeletda/TenPartners/wiki/srs#Overview)
 
 :point_right: [**Use cases**](https://github.com/ayeletda/TenPartners/wiki/srs#Use-cases)
 
@@ -73,21 +75,31 @@
 
 ## Introduction
 ### Goal
+
+# אפשר להכניס לפה את הפסקה של ההסבר של בן, וחוצמזה יש להפוך לאנגלית את מה שבקובץ וורד
+
 ### Scope
 
 The system will be a web application that is based on a client-server model.
+
 Client-side: sending requests to the server.
+
 Server-side: managing the database.
-*admin????
-The database 
+
+The database will contain the projects' information votes and comments and the users' information.
+
 The application will be used in all over the world, so it will be only in English.
 
 Limits of the system:
+
 1. In each TenPartnerShip there will be only 10 members.
+
 2. The user will not be able to earase any detail in the application.
 
-Software: We are going to use Angular 2 as a platform for building the web applications.
+Software: We are going to use Angular 2 as the platform for building the web applications.
+
 There are planned to be 10 users in each TenPartnership, and at least 10 TenPartnerships (in the begining).
+
 Hardware: The project doesn't refer to any hardware component.
 
 Significant reliability and performance:
@@ -116,22 +128,53 @@ The document will contain:
 * Environmental Requirements.
 
 ## Use cases
+
 ### Actor & Stakeholer Table
+
+# טבלה מהוורד
 
 ### Main Use-case Diagram
 
+# לעשות קישור לתמונה שיש בקובץ וורד
+
 ### UC1
+
+#טבלה מהוורד (וגם שרטוט???)
 
 ### UC2
 
+#טבלה מהוורד (וגם שרטוט???)
+
 ## User Stories
+
+# סיפורים מהטבלאות של התרחישים שיש לנו
 
 ## Environmental Requirements
 ### Software Requirements
+
+#מוצרי תוכנה, שרותים, חבילות וממשקים (Application Programming Interfaces) שבתכנון לשימוש.
+
+We are going to use Angular 2 as a platform for building the web applications.
+
+There are planned to be 10 users in each TenPartnership, and at least 10 TenPartnerships (in the begining). 
+
 ### Hardware Requirements
+
+# אם אין אצלנו אפשר לכתוב שאין אצלנו או למחוק את הנקודה הזו (ואז לא לשכוח למחוק גם מהקישור שעשינו לזה למעלה)
+
 ### Additional Requirements
+
+# תקנים נדרשים, אבטחה, אמינות, נוחות, עמידות לתקלות
+
 ### Other / Non-functioanl Requirements
+
+# השאלות שהכנו לשלוח לבן + דרישות לא פונקציונליות נוספות
+
 ### User Interface Prototype
 
+# תמונות וקישור לקוד של כל המסכים של האפליקציה (רק העיצוב שלהם)
+
 ## Requirements Table
+
+# טבלת דרישות (ממוספרת) לא חובה, אבל אם מוחקים לא לשכוח למחוק קישור מתוכן העניינים
 
