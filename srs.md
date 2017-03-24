@@ -97,13 +97,20 @@ many of the major hot-button issues facing the Jewish communal world today.
 ### Goal
 Our product is a web application developed for TenPartners (client) and will be used by groups of 10 people who wish to contribute money to the Jewish community and influence the usage of their contribution. The application will allow each group to upload, discuss, and vote on ideas for community projects. The source of the proposals is the TenPartners general database, suggestions from the field and suggestions from participants in the groups themselves. The project is designed to make it easier for members of the group to avoid the need to meet face-to-face in reality, thereby enabling people who do not have time.
 The project will serve as a fertile ground platform for receiving ideas for community projects and raising them for discussion and deciding whether to accept them.
+
 Supported operations by the product:
-1)Access product content only for authorized users.
-2)Getting ideas. (Also requires access to the TenPartners repository and access to people's suggestions)
-3)Suggesting ideas.
-4)Discussion of different ideas. (This is possible only after one of the group members took responsibility of the project).
-5)Decision time is two weeks per project.
-6)Voting on the idea project will be accepted if has seven or more out of ten votes. 
+
+1 Access product content only for authorized users.
+
+2 Getting ideas. (Also requires access to the TenPartners repository and access to people's suggestions).
+
+3 Suggesting ideas.
+
+4 Discussion of different ideas. (This is possible only after one of the group members took responsibility of the project).
+
+5 Decision time is two weeks per project.
+
+6 Voting on the idea project will be accepted if has seven or more out of ten votes. 
 
 We note that the product does not constitute a platform for the division of roles in the execution of the community projects themselves and does not deal with their implementation, but rather constitutes a platform for selecting the various projects.
 The product has many advantages, at the micro level - it will allow, for example, saving time for donors, accessibility, concentration of all ideas in one place, separate discussions for each project, and at the macro level will encourage other people to contribute because they will feel influential and capable. And thus the Jewish community will benefit more.
