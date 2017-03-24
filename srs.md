@@ -35,35 +35,35 @@
 
 ## Table of Contents
 
-[**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#Introduction)
+[**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#introduction)
 
-:point_right: [Goal](https://github.com/ayeletda/TenPartners/wiki/srs#Goal)
+:point_right: [Goal](https://github.com/ayeletda/TenPartners/wiki/srs#goal)
 
-:point_right: [Scope](https://github.com/ayeletda/TenPartners/wiki/srs#Scope)
+:point_right: [Scope](https://github.com/ayeletda/TenPartners/wiki/srs#scope)
 
 :point_right: [Glossary](https://github.com/ayeletda/TenPartners/wiki/srs#glossary)
 
-:point_right: [Overview](https://github.com/ayeletda/TenPartners/wiki/srs#Overview)
+:point_right: [Overview](https://github.com/ayeletda/TenPartners/wiki/srs#overview)
 
-[**Use cases**](https://github.com/ayeletda/TenPartners/wiki/srs#Use-cases)
+[**Use cases**](https://github.com/ayeletda/TenPartners/wiki/srs#use-cases)
 
 :point_right: [Actor & Stakeholer Table](https://github.com/ayeletda/TenPartners/wiki/srs#actor--stakeholer-table)
 
 :point_right: [Main Use-case Diagram](https://github.com/ayeletda/TenPartners/wiki/srs#main-use-case-diagram)
 
-:point_right: [UC1](https://github.com/ayeletda/TenPartners/wiki/srs#UC1)
+:point_right: [UC1](https://github.com/ayeletda/TenPartners/wiki/srs#uc1)
 
-:point_right: [UC2](https://github.com/ayeletda/TenPartners/wiki/srs#UC2)
+:point_right: [UC2](https://github.com/ayeletda/TenPartners/wiki/srs#uc2)
 
 [**User Stories**](https://github.com/ayeletda/TenPartners/wiki/srs#user-stories)
 
 [**Environmental Requirements**](https://github.com/ayeletda/TenPartners/wiki/srs#environmental-requirements)
 
-:point_right: [Software Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Software-Requirements)
+:point_right: [Software Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#software-requirements)
 
-:point_right: [Hardware Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Hardware-Requirements)
+:point_right: [Hardware Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#hardware-requirements)
 
-:point_right: [Additional Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#Additional-Requirements)
+:point_right: [Additional Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#additional-requirements)
 
 :point_right: [Other / Non-functioanl Requirements](https://github.com/ayeletda/TenPartners/wiki/srs#other--non-functioanl-requirements)
 
