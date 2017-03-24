@@ -35,6 +35,7 @@
 
 ## Table of Contents
 
+# מה עדיף- עם מעוינים בכולם או בלי כלום? היד שמצביעה בכל מקרה שם..
 
 :point_right: [**Introduction**](https://github.com/ayeletda/TenPartners/wiki/srs#Introduction)
 
@@ -139,11 +140,11 @@ The document will contain:
 
 ### UC1
 
-#טבלה מהוורד (וגם שרטוט???)
+# טבלה מהוורד (וגם שרטוט???)
 
 ### UC2
 
-#טבלה מהוורד (וגם שרטוט???)
+# טבלה מהוורד (וגם שרטוט???)
 
 ## User Stories
 
@@ -152,7 +153,7 @@ The document will contain:
 ## Environmental Requirements
 ### Software Requirements
 
-#מוצרי תוכנה, שרותים, חבילות וממשקים (Application Programming Interfaces) שבתכנון לשימוש.
+# מוצרי תוכנה, שרותים, חבילות וממשקים (Application Programming Interfaces) שבתכנון לשימוש.
 
 We are going to use Angular 2 as a platform for building the web applications.
 
