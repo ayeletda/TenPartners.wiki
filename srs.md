@@ -172,7 +172,7 @@ The document will contain:
 
 ### Main Use-case Diagram
 
-# לעשות קישור לתמונה שיש בקובץ וורד
+![use case](http://up416.siz.co.il/up2/njgvnmiyi5mw.png)
 
 ### UC1
 
