@@ -245,7 +245,7 @@ There are planned to be 10 users in each TenPartnership, and at least 10 TenPart
 
 ### Hardware Requirements
 
-# אם אין אצלנו אפשר לכתוב שאין אצלנו או למחוק את הנקודה הזו (ואז לא לשכוח למחוק גם מהקישור שעשינו לזה למעלה)
+We do not have hardware requirements.
 
 ### Additional Requirements
 
