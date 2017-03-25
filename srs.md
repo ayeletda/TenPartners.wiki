@@ -205,6 +205,24 @@ One of the main actions for which the application was intended is to raise a pro
 
 ### UC2
 
+Vote for uploaded project:
+A second major action for which the application was intended is a vote for the project that was brought up for discussion, and we will analyze it further.
+
+|Name of the scenario       | UC2. Voting for uploaded project.  |  
+| ------------- |:-------------:| 
+|Leading actor  |One of the group members (one of 10 Partners) | 
+|Goal | Selection of a project presented by a member of the team. |
+|Scope and level | The User |
+|Stakeholders and interests | TenPartners members - The amount of project choices affects the execution of a project.The organization itself (TenPartbers) - the goal of the organization is that as many projects as possible are executed so that this goal is achieved by selected projects.Jewish community in the same district - participates and enjoys the chosen projects.|
+|Description | Once a project proposal is submitted for discussion, it is allotted about two weeks to be elected. Each member of the team can decide whether or not to vote for the implementation of the project. Once a majority of 7/10 people have chosen to put the project into practice, the project is chosen. If two weeks have passed and we have not reached a majority of 7/10 votes, the project proposal is rejected and deleted from the list of proposed projects.|
+|Trigger| Some projects are waiting for approval and there is an unexploited budget.|
+|Prerequisite |<ol> <li>One of the members of the group passed the login screen.</li><li> One of the group members took responsibility for the project.</li><li> One of the members of the group suggested that the project be brought up for discussion.</li></ol>|
+|Successful termination conditions | A member of the group managed to vote for the project he wanted. |
+|Termination failure conditions | The group member was unable to vote for the project despite his wishes.|
+|A major success scenario | <ol><li>The system displays a screen in which there are proposals for projects that have been raised for discussion.</li><li>A member of the group votes for one of the projects he wanted.</li><li>The number of votes for the project is updated</li><li> If the number of votes reached 7/10 the project was chosen.</li></ol>|
+|Extensions (Errors)|<ol><li><ul><li>The problem: The allotted time for a vote for the project ended before the member of the group managed to vote for him even though he wanted to.</li><li>Possible treatment: This problem will not be addressed because some of the functionality required of the system is to allocate time to vote to prevent a large number of unwanted proposed projects.</li></ul></li><li><ul><li> The problem: An Internet connection problem caused the vote to fail.</li><li>Possible treatment:We will issue an error message in the event of such an error in order to inform the pointer of the problem and thus allow it to try to point again.</li></ul></li></ol>|
+|Alternative scenarios|One member of the group chooses to vote against the project.|
+
 # טבלה מהוורד (וגם שרטוט???)
 
 ## User Stories
