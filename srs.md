@@ -183,7 +183,24 @@ The document will contain:
 
 ### UC1
 
-# טבלה מהוורד (וגם שרטוט???)
+Raising a project proposal for discussion:
+One of the main actions for which the application was intended is to raise a project proposal for discussion, and we will therefore analyze it in depth.
+
+
+|Name of the scenario       | UC1. Raising a project proposal for discussion  |  
+| ------------- |:-------------:| 
+|Leading actor  |One of the group members (one of 10 Partners) | 
+|Goal | Raising a project proposal for discussion |
+|Scope and level | The User |
+|Stakeholders and interests | Proposes - to bring to the discussion an idea that wants to be implemented.The rest of the TenPartners - will discuss all the raised ideas they have taken responsibility for. The organization itself (TenPartners) - the more people will contribute the more projects will be executed.The Jewish community in the same district - participates and enjoys the chosen projects.|
+|Description | Once a member of the group sees a proposal for a project that interests him and wants to implement it, he raises the proposal for discussion (must at least one member of the group take responsibility for its implementation first) The number of proposals discussed in a certain period is limited (about 5 suggestions).|
+|Trigger|One of the group members has a proposal for a project that he wants to implement.|
+|Prerequisite |<ol> <li>One of the members of the group passed the login screen.</li><li> One of the group members took responsibility for the project.</li></ol>|
+|Successful termination conditions | The proposal was raised for discussion. |
+|Termination failure conditions | The proposal was not discussed.|
+|A major success scenario | <ol><li>The system displays a home screen where there are suggestions for projects that you can choose to upload for discussion, search option, and selection of search database.</li><li>One of the group members chooses one of the projects</li><li>The system displays the information about the project and allows it to choose whether to upload it for discussion.</li><li>He chooses to bring the project up for discussion and remains waiting for one of the members of the group (including himself) to take responsibility for the project.</li><li>If one of the staff members is responsible for the project, the project will be discussed.</li></lo>|
+|Extensions (Errors)|<ol><li><ul><li>The problem: None of the staff members take responsibility for the project and the time allotted for it is therefore not raised for discussion.</li><li>Possible treatment: This problem will not be dealt with because some of the preconditions for raising a project is taking responsibility for it in order to prevent the fall of selected projects between the cracks.</li></ul></li><li><ul><li> The problem: An Internet connection problem caused the upload to fail</li><li>Possible treatment: We will issue an error message in the event of such a malfunction in order to notify the uploader of the problem and thus allow him to try to upload it again.</li></ul></li></ol>
+
 
 ### UC2
 
