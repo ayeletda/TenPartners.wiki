@@ -170,7 +170,7 @@ The document will contain:
 
 ### Main Use-case Diagram
 
-![use case](http://up416.siz.co.il/up2/njgvnmiyi5mw.png)
+![use case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN-1.png)
 
 ### UC1
 
