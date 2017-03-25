@@ -176,12 +176,6 @@ The document will contain:
 |Others | Raise different ideas for community projects for all TenPartners or for a specific district.|
 |The organization itself (TenPartners)|<ol><li></li>The Customers.<li>Provide passwords and permissions for different users. </li></ol>
 |The Jewish community | The Jewish community will benefit from the projects and the results of the selection.|
-  
-
-
-
-
-# טבלה מהוורד
 
 ### Main Use-case Diagram
 
