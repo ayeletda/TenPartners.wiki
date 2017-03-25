@@ -202,6 +202,7 @@ One of the main actions for which the application was intended is to raise a pro
 |Extensions (Errors)|<ol><li><ul><li>The problem: None of the staff members take responsibility for the project and the time allotted for it is therefore not raised for discussion.</li><li>Possible treatment: This problem will not be dealt with because some of the preconditions for raising a project is taking responsibility for it in order to prevent the fall of selected projects between the cracks.</li></ul></li><li><ul><li> The problem: An Internet connection problem caused the upload to fail</li><li>Possible treatment: We will issue an error message in the event of such a malfunction in order to notify the uploader of the problem and thus allow him to try to upload it again.</li></ul></li></ol>|
 |Alternative scenarios|<ol><li> One of the people in the group is looking for a proposal for a project according to a particular topic that he chooses to upload.</li><li> One of the members of the group chooses to raise the project proposal on a particular date rather than at the same time.</li></ol>
 
+[link](https://en.wikipedia.org/wiki/Use_case#Design_scopes)
 
 ### UC2
 
@@ -223,7 +224,7 @@ A second major action for which the application was intended is a vote for the p
 |Extensions (Errors)|<ol><li><ul><li>The problem: The allotted time for a vote for the project ended before the member of the group managed to vote for him even though he wanted to.</li><li>Possible treatment: This problem will not be addressed because some of the functionality required of the system is to allocate time to vote to prevent a large number of unwanted proposed projects.</li></ul></li><li><ul><li> The problem: An Internet connection problem caused the vote to fail.</li><li>Possible treatment:We will issue an error message in the event of such an error in order to inform the pointer of the problem and thus allow it to try to point again.</li></ul></li></ol>|
 |Alternative scenarios|One member of the group chooses to vote against the project.|
 
-# טבלה מהוורד (וגם שרטוט???)
+[link](https://en.wikipedia.org/wiki/Use_case#Design_scopes)
 
 ## User Stories
 
