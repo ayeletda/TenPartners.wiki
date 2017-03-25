@@ -233,7 +233,11 @@ A second major action for which the application was intended is a vote for the p
 ## Environmental Requirements
 ### Software Requirements
 
-# מוצרי תוכנה, שרותים, חבילות וממשקים (Application Programming Interfaces) שבתכנון לשימוש.
+1. The system will be convenient and easy for the user.
+2. The system will allow a team member tenPartners to connect as an administrator.
+3. The system will allow the 10 team members of a group to connect to the specific group.
+4. The system will implement a page of chat to each 10 group members.
+
 
 We are going to use Angular 2 as a platform for building the web applications.
 
