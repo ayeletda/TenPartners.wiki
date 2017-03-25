@@ -1,13 +1,5 @@
 # SRS - Software Requirements Specification 📁 
-# כנראה נצטרך למחוק
-### Prototype & Risk Status 
 
-###  [[SRS-Review-Summary]]
-
-## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
-
-# עד פה
 ## Project Information
 
 🔹 Name: TenPartners
