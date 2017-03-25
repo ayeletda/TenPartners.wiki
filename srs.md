@@ -168,6 +168,19 @@ The document will contain:
 
 ### Actor & Stakeholer Table
 
+|The actor name        |Goals    
+| ------------- |:-------------:| 
+|The organization's database  |<ol><li>Preserves various ideas for projects they have previously done by TenPartners (not necessarily the specific district) that users can access.</li><li>Check whether the incoming user has permission to view the product content.  </li></ol>  | 
+| DB of the main branch     | Keeps different ideas for projects uploaded from different people to all TenPartners groups or pre-designated for the specific district.      |  
+| Group of 10 people (10 Partners) |<ol><li> The Users. </li><li>Accessing the product content using Log-in.</li><li>Raise the various ideas for discussion. </li> <li>Discussing different ideas.</li><li> Deciding whether to choose an idea or not. </li> </ol>   | 
+|Others | Raise different ideas for community projects for all TenPartners or for a specific district.|
+|The organization itself (TenPartners)|<ol><li></li>The Customers.<li>Provide passwords and permissions for different users. </li></ol>
+|The Jewish community | The Jewish community will benefit from the projects and the results of the selection.|
+  
+
+
+
+
 # טבלה מהוורד
 
 ### Main Use-case Diagram
