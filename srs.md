@@ -244,7 +244,29 @@ We do not have hardware requirements.
 
 ### Other / Non-functioanl Requirements
 
-# השאלות שהכנו לשלוח לבן + דרישות לא פונקציונליות נוספות
+#### Non-functioanl requirements:
+
+▫️ The application will be easy to use for the user.
+
+▫️ The design will be minimalistic.
+
+#### Contradictory or unclear requirements, that will be fixed after a meeting with the client:
+
+▫️ The user will be able to add a comment on a project that was executed in his TenPartnership- where? in the app, on the website?
+
+▫️ The projects can be pulled to the board from the DB. How? in what format will it be? what are the parameters in a form?
+
+▫️ The user will get notifications while a project is on the board too many days. How many days? what kind of notification?
+
+▫️ When a user becomes a leader of a project:
+
+- Will he be able to regret?
+
+- What might happen if he will?
+
+- Will the project get back to the board?
+
+▫️ What is the scope of the DB? How many TenPartnerships are going to use the application?
 
 ### User Interface Prototype
 
