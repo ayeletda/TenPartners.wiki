@@ -41,7 +41,7 @@
 
 ### Risk Management
 
-[Risk Management](https://github.com/ayeletda/TenPartners/wiki/inception#risk-management)
+:point_right: [Risk Management](https://github.com/ayeletda/TenPartners/wiki/inception#risk-management)
 
 ניהול סיכונים- 2 נקודות אחרונות ולא לשכוח עדכון תכנית
 
