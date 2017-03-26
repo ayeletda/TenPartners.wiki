@@ -2,6 +2,8 @@
 
 ## Introduction Document Goals
 
+דף ראשי- 1 ו2
+
 ### Main Product Features & Capabilities
 
 ## Related Documentation
@@ -15,7 +17,7 @@
 
 ### Deployment Diagrams
 
-דיאגרמת הפצצה- 
+דיאגרמת הפצה- 
 מכונות- מלבנים תלת מימדיים..
 
 
@@ -29,11 +31,23 @@
 
 ### Persistence
 
+טבלאות של SQL ושאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
+
 ### Non-functional Requirements
 
+לא פונקציונליות
 ארכיטקטורה לעונה על דרישות לא פונקציונליות, למשל ציור של שרת יכול להראות שהאפליקציה בווב גם בלי שתהיה כך..
 
+
+### Risk Management
+
+[Risk Management](https://github.com/ayeletda/TenPartners/wiki/inception#risk-management)
+
+ניהול סיכונים- 2 נקודות אחרונות ולא לשכוח עדכון תכנית
+
 #### Security
+
+אין איזכור לא למחוק בנתיים
 
 ### Initial Test Plan (optional)
 
