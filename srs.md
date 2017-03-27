@@ -275,7 +275,8 @@ We do not have hardware requirements.
 
 ### User Interface Prototype
 
-# תמונות וקישור לקוד של כל המסכים של האפליקציה (רק העיצוב שלהם)
+![](http://www.interload.co.il/upload/1329339.png)
+![](http://www.interload.co.il/upload/4518762.png)
 
 ## Requirements Table
 
