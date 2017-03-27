@@ -60,7 +60,6 @@
 
 :point_right: [User Interface Prototype](https://github.com/ayeletda/TenPartners/wiki/srs#user-interface-prototype)
 
-[**Requirements Table**](https://github.com/ayeletda/TenPartners/wiki/srs#requirements-table)
 
 
 ## Introduction
@@ -287,7 +286,4 @@ We do not have hardware requirements.
 
 [app code](https://github.com/ayeletda/TenPartners/tree/master/TenPartnersApp)
 
-## Requirements Table
-
-# טבלת דרישות (ממוספרת) לא חובה, אבל אם מוחקים לא לשכוח למחוק קישור מתוכן העניינים
 
