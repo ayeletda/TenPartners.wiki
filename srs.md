@@ -281,7 +281,7 @@ We do not have hardware requirements.
 
 **page afrer login**
 
-![](http://www.interload.co.il/upload/5846555.png)
+![](http://www.interload.co.il/upload/4642196.png)
 
 **voting projects page**
 
