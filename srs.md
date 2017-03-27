@@ -283,7 +283,7 @@ We do not have hardware requirements.
 
 ![](http://www.interload.co.il/upload/5846555.png)
 
-**app pages:**
+**votting projects page**
 
 ![](http://www.interload.co.il/upload/4518762.png)
 
