@@ -240,7 +240,12 @@ We do not have hardware requirements.
 
 ### Additional Requirements
 
-# תקנים נדרשים, אבטחה, אמינות, נוחות, עמידות לתקלות
+1. We will use Google's encryption in order to achieve security.
+2. System design based on the requirements of "TenPartners" manager.
+3. Storage and maintenance data for projects managed by the organization.
+4. The ideal database should be big, dynamic and quick enough even if it grows significantly. We will start from a small database and the organization will provide his ideal database if wants it.
+5. Any user with logon permissions can view all the projects and basic information of his crew.
+6. Any user with logon permissions can edit the details of the projects for which he took responsibility.
 
 ### Other / Non-functioanl Requirements
 
