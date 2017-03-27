@@ -279,6 +279,9 @@ We do not have hardware requirements.
 
 ![](http://www.interload.co.il/upload/1329339.png)
 
+**page afrer login**
+
+![](http://www.interload.co.il/upload/5846555.png)
 
 **app pages:**
 
