@@ -275,7 +275,13 @@ We do not have hardware requirements.
 
 ### User Interface Prototype
 
+Login page:
+
 ![](http://www.interload.co.il/upload/1329339.png)
+
+
+app pages:
+
 ![](http://www.interload.co.il/upload/4518762.png)
 
 ## Requirements Table
