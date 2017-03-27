@@ -16,12 +16,6 @@
 
  ▫️  Racheli Elias
 
-### Related Documents
-
-
-▫️ 
-
-▫️ 
 
 
 ## Table of Contents
