@@ -212,7 +212,14 @@ A second major action for which the application was intended is a vote for the p
 
 ## User Stories
 
-# סיפורים מהטבלאות של התרחישים שיש לנו
+|       | The story |  Description
+| ------------- | ------------- |:-------------:| 
+| Us1 |Fill out a project proposal form|As a person who want to propose idea for a new project I would like to suggest it in the application in a way that one of the ten members of the group will be able to decide if to manage it or not. A project proposal can be made by one of the ten members of tenPartners, the Administrator or an "outsider" who wants the members of the group to execute his specific project.The form is the same in every proposal, but we need to pay attention to the different permissions and not allow any outsider to manage a project. |
+|US2|The project management|As one of the ten members of the group I want to suggest some project in a way that I will be in charge on the project if the project is selected.|
+|US3|Voting for the project|As one of the ten members of the group I want to get permission to vote for or against a project so that I can influence the decision whether to execute the project or not.|
+|US4|Feedback on a project|As the main administrator I would like to receive feedback in the application on a project that has been executed in a way that the rest of the members of TenPartner that use the system will be able to view the feedback as part of the project page.|
+|US5|Project Time Alert|As the main administrator I would like to alert members who have not yet voted so they will rush to vote before the project will be deleted.
+|US6|Delete a project|As the main administrator I would like to delete a project that spent some time in the system without anyone taking responsibility for it, so that new projects will be discussed and projects that are not relevant will not take up any unnecessary space.|
 
 ## Environmental Requirements
 ### Software Requirements
