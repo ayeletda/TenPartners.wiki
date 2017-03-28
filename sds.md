@@ -1,4 +1,4 @@
-# SDS - Software Design Specification :memo:
+# SDS - Software Design Specification ✏️ 
 
 ## Introduction Document Goals
 
