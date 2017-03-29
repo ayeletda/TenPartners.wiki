@@ -63,6 +63,7 @@ Describe what characteristics of the system are planned to be tested and why it 
 דיאגרמת הפצה- 
 מכונות- מלבנים תלת מימדיים..
 
+![Deployment Diagram](https://github.com/ayeletda/TenPartners/blob/master/Untitled%20Diagram.jpg)
 
 ### CRC Cards & Class Diagrams
 
