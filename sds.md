@@ -32,10 +32,20 @@ Develop user documentation in Wiki
 <li>Wireframes</li>
 Describe what characteristics of the system are planned to be tested and why it is sufficient. Describe how these tests will be performed.
 </ol>
-
-
-
 ### Main Product Features & Capabilities
+
+|The capabiltiy        |Risk level of not realizing the ability  |Description
+| -------------|----------------- |:-------------:| 
+|Login to the system|average|The TenPartners members need to be able to connect to the system with their permissions|
+|Register to the system|average|The TenPartners members need to be able to register to the system and get their permissions|
+|Vote for project|high|The TenPartners need the ability to vote for a project in order to influence the project's choice|
+|Send message in the chat of the group|high|The TenPartners members need to be able to Communicate between them on the various projects|
+|See message in the chat of the group|high|The TenPartners members need to be able to Communicate between them on the various projects|
+|See the budget of the group|average|The TenPartners members need to be able to see their budget so that when they will vote to project they will know if it is possible to execute this project or not.|
+|See the project description|low|The TenPartners members need to be able to see the project description in order to decide if to vote for the project.  |
+|Update personal details|average|The TenPartners members need to be able to update their personal details|
+
+
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
