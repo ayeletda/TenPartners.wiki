@@ -1,8 +1,39 @@
 # SDS - Software Design Specification ✏️ 
 
+This document will describe the Templates in which we manage the system architecture.
+The document we will describe the structure of the various classes.
+We will design the various components of the system(DataBase, users, Design the app pages, functionality), and the connections between them.
+
 ## Introduction Document Goals
 
-דף ראשי- 1 ו2
+<ul><li>Planning the system correctly and efficiently</li>
+<li>Preparation of neat code divided into organized structures</li>
+<li>Preparing an orderly structure so that we can write a neat code divided into organized structures</li>
+<li>Check the correctness of the structure</li>
+</ul>
+
+The document describe:
+<ol><li>Deployment Diagrams:</li>
+The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
+<li>CRC Cards & Class/Object Diagrams:</li>
+Design "Chart" with 3-4 "CRC Cards" for the main classes in our app, a list of responsibilities and their relationships and also UML diagram describing the main relationships between the departments.
+<li>Sequence Diagrams:</li>
+Describes the interaction between the different parts of the system it will help us understand the functionality of the system.
+<li>Persistence</li>
+Design of the database: Create Tables of data retention tables and write Queries in sql to manage the data
+<li>Non-functional Requirements</li>
+Describe how the system design meets the non-functional requirements.
+<li>Risk Management</li>
+Describe the risks we face in developing the application.
+<li> Security</li>
+Describe how to secure our app.
+<li>Initial Test Plan (optional)</li>
+Develop user documentation in Wiki
+<li>Wireframes</li>
+Describe what characteristics of the system are planned to be tested and why it is sufficient. Describe how these tests will be performed.
+</ol>
+
+
 
 ### Main Product Features & Capabilities
 
