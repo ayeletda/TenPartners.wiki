@@ -32,7 +32,9 @@ Develop user documentation in Wiki
 <li>Wireframes</li>
 Describe what characteristics of the system are planned to be tested and why it is sufficient. Describe how these tests will be performed.
 </ol>
+
 ### Main Product Features & Capabilities
+
 
 |The capabiltiy        |Risk level of not realizing the ability  |Description
 | -------------|----------------- |:-------------:| 
