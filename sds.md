@@ -75,9 +75,9 @@ Describe what characteristics of the system are planned to be tested and why it 
 
 ### Persistence
 The tables (underline is a primary key):
-![tables](http://www.up2me.co.il/images/5452706.png)
+![tables](http://www.up2me.co.il/images/54122855.jpg)
 ERD diagram:
-![ERD](http://www.up2me.co.il/images/82897967.png)
+![ERD](http://www.up2me.co.il/images/32376886.jpg)
 
 TODO ושאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
 
