@@ -74,8 +74,12 @@ Describe what characteristics of the system are planned to be tested and why it 
 דיאגרמה אחת של התנהגות
 
 ### Persistence
+The tables (underline is a primary key):
+![tables](http://www.up2me.co.il/images/5452706.png)
+ERD diagram:
+![ERD](http://www.up2me.co.il/images/82897967.png)
 
-טבלאות של SQL ושאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
+TODO ושאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
 
 ### Non-functional Requirements
 
