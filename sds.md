@@ -77,9 +77,10 @@ Describe what characteristics of the system are planned to be tested and why it 
 The tables (underline is a primary key):
 ![tables](http://www.up2me.co.il/images/54122855.jpg)
 ERD diagram:
-![ERD](http://www.up2me.co.il/images/32376886.jpg)
-
-TODO ושאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
+![ERD](http://www.up2me.co.il/images/7969565.jpg)
+*The primary key of a selected project is the primary key of an optional project, and project can be elected only if tenmember chooses to manage him.
+ 
+TODO SQLשאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
 
 ### Non-functional Requirements
 
