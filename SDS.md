@@ -107,6 +107,17 @@ TODO SQLשאילתות ובנוסף טפסי פרויקטים כשנקבל מב�
 | 9 | Development | Lack of knowledge in software so that we can't implement features. | 3 | 1 | 3 | By design and understanding all parts of the system in depth we understood which issues we need to deal with and we consult with people with experience in the field. | Reading online materials and consultations with experienced people. |
 | 10 | Development | Unfamiliarity with the development environment. | 3 | 1 | 3 | By design and understanding all parts of the system in depth we understood which issues we need to deal with and we consult with people with experience in the field. | Reading online materials and consultations with experienced people. |
 
+The main risk in our project is compliance with client requirements. Our client has specific and well defined requirements. He knew what he wanted from the beginning and he expects us to stand in them.
+we will Handle with this risk by a deeper and tighter surveillance.
+The prototype we built made us understand the parts of the system that we have to deal with in order to qualify.
+
+
+
+
+
+
+
+
 ניהול סיכונים- 2 נקודות אחרונות ולא לשכוח עדכון תכנית
 
 #### Security
