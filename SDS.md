@@ -94,18 +94,18 @@ TODO SQLשאילתות ובנוסף טפסי פרויקטים כשנקבל מב�
 
 ### Risk Management
 
-| # | Risk's type | Risk | Probability   (P) | Severity   (S) | Weight (P*S) | Treatment / Prevention plan |
-|---|----------|---------------|-----------|----------|-----------|---------------------------------------------------|
-| 1 | Resources | project's budgeted resources (like money) are not enough. |    2 | 5 | 10 | Making a ballpark for the project and preparing contingency plans in case that it reduced. |
-| 2 | Requirement | The application doesn't meet the customer's requirements. | 4 | 5 | 20 | Showing a prototype to the client for reduction and prevention surprises. |
-| 3 | Requirement | The customer change requirements. | 1 | 4 | 4 | Showing a prototype to the client for reduction and prevention surprises. |
-| 4 | Technology | Lower application performance –Problems and mismatch as a result of the updated versions of operating systems. | 2 | 3 | 6 | Pushing updates to the application and improvement of the code. |
-| 5 | Technology | A complicated user interface to use. | 2 | 4 | 8 | Feedback and discussion group about the interface. |
-| 6 | Estimation | Development time estimates were wrong. | 4 | 5 | 20 | Setting properties and basic features to the Publish of the application and adding the missing after the exit. |
-| 7 | Development | The customer change requirements | 1 | 4 | 4 | Division of roles for couples so that, if one leaves will be who replaces him. |
-| 8 | Development | The application doesn't handle with the load. | 3 | 4 | 12 | Finding out the maximum number of users that the client wants to be online simultaneously and taking a large measure of expected. |
-| 9 | Development | Lack of knowledge in software so that we can't implement features. | 5 | 5 | 25 | Reading online materials and consultations with experienced people. |
-| 10 | Development | Unfamiliarity with the development environment. | 3 | 3 | 9 | Reading online materials and consultations with experienced people. |
+| # | Risk's type | Risk | Probability   (P) | Severity   (S) | Weight (P*S) | Prevention program | Treatment program |
+|-|---|------|-------|-------|--------|-----------------------------------------|-------------------------------------------|
+| 1 | Resources | project's budgeted resources (like money) are not enough. | 2 | 2 | 4 | By design and understanding all parts of the system in depth we reestimated the expenses of the project and updated the client about additional costs in case he wants to upgrade the product (Such increased storage volume) | Raising money or checking where can download future costs. |
+| 2 | Requirement | The application doesn't meet the customer's requirements. | 1 | 3 | 3 | We showed a prototype of the design to the client and explained the functionality with it. We asked the customer what he wanted to improve or change.| Reaching agreement on a basic design that will not change during the project and allowing for discussions, improvements, and changes to some of the design.|
+| 3 | Requirement | The customer change requirements. | 1 | 2 | 2 | We showed a prototype of the design to the client and explained the functionality with it. We asked the customer what he wanted to improve or change. | Allowing for discussions, improvements, and changes to some of the design.|
+| 4 | Technology | Lower application performance – Problems and mismatch as a result of the updated versions of operating systems. | 2 | 1 | 2 | By design and understanding the application performance we read and inquired about the platforms we will use.| Pushing updates to the application and improvement of the code. |
+| 5 | Technology | A complicated user interface to use. | 2 | 2 | 4 | By design and understanding all parts of the system in depth we designed the interface to make it as user-friendly as possible | Feedback and discussion group about the interface. |
+| 6 | Estimation | Development time estimates were wrong. | 3 | 2 | 6 | By design and understanding all parts of the system in depth we reestimated the duration of the project | Setting properties and basic features to the Publish of the application and adding the missing after the exit. |
+| 7 | Development | One of the crew members leaves | 1 | 1 | 1 | Division of responsibility for each design part for couples so that in the event that one of the staff members leaves, there will be someone who will replace him | The member of the departing member will replace him |
+| 8 | Development | The application doesn't handle with the load. | 3 | 2 | 6 | We estimated with the client the load that should be on the application and consulted with the practitioner about the appropriate work platform | consulted with the practitioner again about the appropriate work platform. |
+| 9 | Development | Lack of knowledge in software so that we can't implement features. | 3 | 1 | 3 | By design and understanding all parts of the system in depth we understood which issues we need to deal with and we consult with people with experience in the field. | Reading online materials and consultations with experienced people. |
+| 10 | Development | Unfamiliarity with the development environment. | 3 | 1 | 3 | By design and understanding all parts of the system in depth we understood which issues we need to deal with and we consult with people with experience in the field. | Reading online materials and consultations with experienced people. |
 
 ניהול סיכונים- 2 נקודות אחרונות ולא לשכוח עדכון תכנית
 
