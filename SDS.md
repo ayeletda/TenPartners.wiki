@@ -113,15 +113,6 @@ The foundations' prototype we built made us understand the parts of the system t
 The statecharts help us to disassemble the requirements for details and we will confront them with the client in order to get to the depth of his wishes.
 
 
-
-
-
-
-
-
-
-ניהול סיכונים- 2 נקודות אחרונות ולא לשכוח עדכון תכנית
-
 #### Security
 
 אין איזכור לא למחוק בנתיים
