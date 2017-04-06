@@ -59,7 +59,7 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 5. Testings - This step includes testing the application, perhaps also letting people to try it.
 **Estimated Duration: 1-2 weeks.**
 
-6. Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new tesrings.
+6. Changes - If necessary, this step includes making some changes in the application according to the conclusions of the testing step, and also new testings.
 **Estimated Duration: 1-2 weeks.**
 
 - During each step, we make tests.
@@ -74,11 +74,11 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 | 1 | Meeting with Ben | 16.3.17 | Done |
 | 2 | Requirements | 24.3.17 | Done |
 | 3 | Meeting with Ben | 26.3.17 | Done |
-| 4 | Presenting the SRS to Yaakov | 28.3.17 |  |
+| 4 | Presenting the SRS to Yaakov | 28.3.17 | Done |
 | 5 | Fixing the SRS | 30.3.17 |  |
 | 6 | SDS | 2.4.17 | In process |
 | 7 | Prototype | 9.4.17 | In process |
-| 8 | ZFR | 22.4.17 |  |
+| 8 | ZFR | 22.4.17 | In process |
 
 ### Risk Management
 
