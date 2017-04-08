@@ -58,12 +58,9 @@ Describe what characteristics of the system are planned to be tested and why it 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-### Deployment Diagrams
+### Deployment Diagram
 
-דיאגרמת הפצה- 
-מכונות- מלבנים תלת מימדיים..
-
-![Deployment Diagram](https://github.com/ayeletda/TenPartners/blob/master/Untitled%20Diagram.jpg)
+![Deployment Diagram](https://github.com/ayeletda/TenPartners/blob/master/Deployment%20Diagram.png)
 
 ### CRC Cards & Class Diagrams
 
