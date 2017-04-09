@@ -70,6 +70,8 @@ Describe what characteristics of the system are planned to be tested and why it 
 
 דיאגרמה אחת של התנהגות
 
+![Sequence Diagram 1](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%201.png)
+
 ### Persistence
 The tables (underline is a primary key):
 ![tables](http://www.up2me.co.il/images/54122855.jpg)
