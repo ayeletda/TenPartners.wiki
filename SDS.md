@@ -83,8 +83,6 @@ The tables (underline is a primary key):
 ERD diagram:
 ![ERD](http://www.up2me.co.il/images/7969565.jpg)
 *The primary key of a selected project is the primary key of an optional project, and project can be elected only if tenmember chooses to manage him.
- 
-TODO SQLשאילתות ובנוסף טפסי פרויקטים כשנקבל מבן
 
 ### Non-functional Requirements
 
