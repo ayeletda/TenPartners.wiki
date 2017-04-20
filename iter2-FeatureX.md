@@ -11,9 +11,9 @@ Add the Functionality of:
 </ul>
 
 ## Team Roles
-Scrum Master : Avia
+Scrum Master : Ayelet
 
-Product Owner :Hadas
+Product Owner :Racheli
 
 ## Task Management
 
