@@ -163,7 +163,7 @@ The document will contain:
 
 ### Main Use-case Diagram
 
-![use case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN-1.png)
+![use case](https://github.com/Avia-Cheriker/Applications-use-cases/blob/master/TENPartners%20use-case%20EN.png)
 
 ### UC1
 
