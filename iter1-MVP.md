@@ -1,4 +1,4 @@
-Iteration 1
+# Iteration 1
 Finish the app screens
 Add the Functionality of:
 <ul>
@@ -8,3 +8,5 @@ Add the Functionality of:
 <li>US4.View Past projects in ten partners</li>
 <li>US5.Add option to Fill out a project proposal form</li>
 </ul>
+
+## Iteration Goals
