@@ -5,12 +5,11 @@
 
 ## Iteration Goals
 <ol>
-<li>Define the tructure of the software</li>
-<li>Define the next Iterations</li>
-<li>Create project page</li>
 <li>List the User Stories sorted by customer needs and divided by rounds</li>
 <li>Display our Prototype - the App screens view</li>
-<li>Start using the Angular operating environment</li>
+<li>Getting started with version management</li>
+<li>Preliminary documentation</li>
+<li>Planning the first round using the Scram method</li>
 </ol>
 
 ## Team Roles
