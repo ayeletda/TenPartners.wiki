@@ -1,4 +1,6 @@
-Iteration 2
+#Iteration 2
+
+## Iteration Goals
 Add the Functionality of:
 <ul>
 <li>US6.The project management</li>
@@ -7,3 +9,27 @@ Add the Functionality of:
 <li>US9.Get Feedback on a project</li>
 <li>US10.Get Project Time Alert</li>
 </ul>
+
+## Team Roles
+Scrum Master : Avia
+
+Product Owner :Hadas
+
+## Task Management
+
+#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+
+#### Total Estimation
+
+#### Screen shots
+
+## Documentation
+Relevant docs. diagrams
+
+## Meeting Summaries
+
+## Retrospective
+
+### Process, Methods & Tools
+
+## Next [[Iter1-MVP-XXX]] Planning
