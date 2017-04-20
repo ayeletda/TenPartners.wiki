@@ -214,12 +214,22 @@ A second major action for which the application was intended is a vote for the p
 
 |       | The story |  Description
 | ------------- | ------------- |:-------------:| 
-| Us1 |Fill out a project proposal form|As a person who want to propose idea for a new project I would like to suggest it in the application in a way that one of the ten members of the group will be able to decide if to manage it or not. A project proposal can be made by one of the ten members of tenPartners, the Administrator or an "outsider" who wants the members of the group to execute his specific project.The form is the same in every proposal, but we need to pay attention to the different permissions and not allow any outsider to manage a project. |
-|US2|The project management|As one of the ten members of the group I want to suggest some project in a way that I will be in charge on the project if the project is selected.|
-|US3|Voting for the project|As one of the ten members of the group I want to get permission to vote for or against a project so that I can influence the decision whether to execute the project or not.|
-|US4|Feedback on a project|As the main administrator I would like to receive feedback in the application on a project that has been executed in a way that the rest of the members of TenPartner that use the system will be able to view the feedback as part of the project page.|
-|US5|Project Time Alert|As the main administrator I would like to alert members who have not yet voted so they will rush to vote before the project will be deleted.
-|US6|Delete a project|As the main administrator I would like to delete a project that spent some time in the system without anyone taking responsibility for it, so that new projects will be discussed and projects that are not relevant will not take up any unnecessary space.|
+|US1|Web user Authentication |As a one of the ten members and As the administrator We need to have the ability to connent to the system by Using a user name and password and to have the ability to use the Remember me option in order to keep our user in the app so we will sign in again in an easier way.|
+|US2|View other people suggestions |As one of the ten members of the group I want to view other people suggestions for projects so that I will can choose if to take responsibility for it.|
+|US3|View stuff suggestions |As one of the ten members of the group I want to view stuff suggestions projects so that I will can decide if to vote for or ageinst the project.|
+|US4|Past projects in ten partners |As one of the ten members of the group I want to view last projects to get information about the organization and to get a perspective on the possible projects.|
+|US5|Fill out a project proposal form|As a one of the ten members that want to propose idea for a new project I would like to suggest it in the application in a way that one of the ten members of the group will be able to decide if to manage it or not. A project proposal can be made by one of the ten members of tenPartners, the Administrator or an "outsider" who wants the members of the group to execute his specific project.The form is the same in every proposal, but we need to pay attention to the different permissions and not allow any outsider to manage a project. |
+|US6|The project management|As one of the ten members of the group I want to suggest some project in a way that I will be in charge on the project if the project is selected.|
+|US7|Chat discussion about a project|As one of the ten members I  want to have the ability to write and read in the chat about a specific project|
+|US8|Voting for the project|As one of the ten members of the group I want to get permission to vote for or against a project so that I can influence the decision whether to execute the project or not.|
+|US9|Feedback on a project|As the main administrator I would like to receive feedback in the application on a project that has been executed in a way that the rest of the members of TenPartner that use the system will be able to view the feedback as part of the project page.|
+|US10|Project Time Alert|As the main administrator I would like the members to be warned if they have not yet voted so they will rush to vote before the project will be deleted.
+|US11|Delete a project after A specified time|As the main administrator I would like that the project that spent two weeks in the system without anyone taking responsibility for it will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary space.|
+|US12|Delete an unselected project| As the main administrator I would like that project that  not have being choosen by more than 6 members will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary spaceor.
+|US13|Change the cost of the project|As the main administrator I would like to be able to change the cost of the projects|
+|US14|Change the date of the project |As the main administrator I would like to be able to change the date of the projects|
+|US15|Delete a project|As the main administrator I would like to be able to delete projects|
+
 
 ## Environmental Requirements
 ### Software Requirements
