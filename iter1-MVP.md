@@ -1,4 +1,7 @@
 # Iteration 1
+
+## Iteration Goals
+
 Finish the app screens
 Add the Functionality of:
 <ul>
@@ -9,4 +12,27 @@ Add the Functionality of:
 <li>US5.Add option to Fill out a project proposal form</li>
 </ul>
 
-## Iteration Goals
+
+## Team Roles
+Scrum Master : Avia
+
+Product Owner :Hadas
+
+## Task Management
+
+#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+
+#### Total Estimation
+
+#### Screen shots
+
+## Documentation
+Relevant docs. diagrams
+
+## Meeting Summaries
+
+## Retrospective
+
+### Process, Methods & Tools
+
+## Next [[Iter1-MVP-XXX]] Planning
