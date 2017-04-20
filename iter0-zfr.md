@@ -4,8 +4,19 @@
 לתכנן באבני דרך 4 סבבים שנעשה אחרי פסח בכל איטרציה מה נעשה ולתת לזה שם שקשור ממש לפרויקט שלנו וללקוח, למשל הצבעה לפרויקט
 
 ## Iteration Goals
+<ol>
+<li>Define the tructure of the software</li>
+<li>Define the next Iterations</li>
+<li>Create project page</li>
+<li>List the User Stories sorted by customer needs and divided by rounds</li>
+<li>Display our Prototype - the App screens view</li>
+<li>Start using the Angular operating environment</li>
+</ol>
 
 ## Team Roles
+Scrum Master : Adva
+
+Product Owner :Ayelet
 
 ## Task Management
 
