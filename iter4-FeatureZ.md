@@ -2,7 +2,6 @@
 
 ## Iteration Goals
 Testing software
-Show the application to the client
 
 ## Team Roles
 Scrum Master :Avia
