@@ -95,6 +95,9 @@ Every sprint starts by creating tasks and dividing them among the staff members,
 | 9 | Development | Lack of knowledge in software so that we can't implement features. | 5 | 5 | 25 | Reading online materials and consultations with experienced people. |
 | 10 | Development | Unfamiliarity with the development environment. | 3 | 3 | 9 | Reading online materials and consultations with experienced people. |
 
+### A main risk that does not depend on us:
+Platform that does not support the app - If we turn the project into an application, IOS may not support the application because it is intended for a closed group (10 people) and not open to the entire population.
+
 ## Development
 
 ### Tools
