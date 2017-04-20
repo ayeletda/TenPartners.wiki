@@ -25,4 +25,3 @@ Relevant docs. diagrams
 
 ### Process, Methods & Tools
 
-## Next [[Iter1-MVP-XXX]] Planning
