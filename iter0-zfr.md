@@ -6,11 +6,11 @@ Iteration 1
 Finish the screens
 Add the Functionality of:
 <ul>
-<li>US1.Web user Authentication</li>
+<li>US1.Web user Authentication - the login page </li>
 <li>US2.View other people suggestions</li>
 <li>US3.View stuff suggestions</li>
 <li>US4.Past projects in ten partners</li>
-<li>US5.Fill out a project proposal form</li>
+<li>US5.Add option to Fill out a project proposal form</li>
 </ul>
 Iteration 2
 Add the Functionality of:
@@ -24,11 +24,11 @@ Add the Functionality of:
 Iteration 3
 Add the Functionality of:
 <ul>
-<li>US11.Delete a project after A specified time</li>
+<li>US11.Delete a project after two weeks</li>
 <li>US12.Delete an unselected project</li>
-<li>US13.Change the cost of the project</li>
-<li>US14.Change the date of the project</li>
-<li>US15.Delete a project|As the main administrator I would like to be able to delete projects</li>
+<li>US13.Add to the administrator option to change the cost of the project</li>
+<li>US14.Add to the administrator option to change the date of the project</li>
+<li>US15.Add to the administrator option to delete a project</li>
 </ul>
 Iteration 4
 Testing software
