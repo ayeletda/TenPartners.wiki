@@ -5,25 +5,31 @@
 Iteration 1
 Finish the screens
 Add the Functionality of:
-|US1|Web user Authentication
-|US2|View other people suggestions
-|US3|View stuff suggestions
-|US4|Past projects in ten partners
-|US5|Fill out a project proposal form
+<ul>
+<li>US1.Web user Authentication</li>
+<li>US2.View other people suggestions</li>
+<li>US3.View stuff suggestions</li>
+<li>US4.Past projects in ten partners</li>
+<li>US5.Fill out a project proposal form</li>
+</ul>
 Iteration 2
 Add the Functionality of:
-|US6|The project management
-|US7|Chat discussion about a project
-|US8|Voting for the project
-|US9|Get Feedback on a project
-|US10|Get Project Time Alert
+<ul>
+<li>US6.The project management</li>
+<li>US7.Chat discussion about a project</li>
+<li>US8.Voting for the project</li>
+<li>US9.Get Feedback on a project</li>
+<li>US10.Get Project Time Alert</li>
+</ul>
 Iteration 3
 Add the Functionality of:
-|US11|Delete a project after A specified time
-|US12|Delete an unselected project
-|US13|Change the cost of the project
-|US14|Change the date of the project
-|US15|Delete a project|As the main administrator I would like to be able to delete projects|
+<ul>
+<li>US11.Delete a project after A specified time</li>
+<li>US12.Delete an unselected project</li>
+<li>US13.Change the cost of the project</li>
+<li>US14.Change the date of the project</li>
+<li>US15.Delete a project|As the main administrator I would like to be able to delete projects</li>
+</ul>
 Iteration 4
 Testing software
 
