@@ -61,6 +61,8 @@ In the next iteration we will do Testing to the software
 
 #### Screen shots
 
+![Project Management Board iter0 first](http://up416.siz.co.il/up2/yjn2q2mwxinh.png)
+
 ## Documentation
 Relevant docs. diagrams
 
