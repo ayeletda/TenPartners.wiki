@@ -16,4 +16,4 @@ You can also entrees to the screen with all the projects that have management an
  In addition, you can see what projects you can choose to manage, and you may also go to setting and change details page about yourself, for instance- your e-mail.
 
 ### How to Report bugs:
-For report any bugs issue or any other problem with application, please contact with the Master Database.
+For report any bugs issue or any other problem with the application, please contact with the Master Database.
