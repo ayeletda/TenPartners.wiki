@@ -1,7 +1,35 @@
 # Iteration 0 - Zero Feature Release
 
-להכניס למערכת ניהול המשימות (אישיו) את כל סיפורי המשתמש
-לתכנן באבני דרך 4 סבבים שנעשה אחרי פסח בכל איטרציה מה נעשה ולתת לזה שם שקשור ממש לפרויקט שלנו וללקוח, למשל הצבעה לפרויקט
+
+צרפו קישור להפצת אב-הטיפוס שלכם. בשלב זה ההפציה יכולה להיות מסך פשוט עם מידע ראשוני על הפרויקט, אך מומלץ להתחיל לבדוק טכנולוגיות נוספות נדרשות. במידת הצורך פרטו בעמוד ה-ZFR את תכולות אב הטיפוס.
+
+
+The application's screens:
+
+1. login
+
+2. "home page"- the DB- all the projects (for searching or adding comments about old projects)
+
+3. settings
+
+4. adding a project (a form)
+
+5. board- pulled projects
+
+6. projects for voting (with status and chat)
+
+7. my projects (the user's own projects)
+
+The prototype includes some of the screens.
+
+Here are some links to them:
+
+קישור להפצת אב טיפוס להוסיף בסוגריים
+
+ ▫️  [Home page]()
+
+ ▫️  [Login page](https://tenpartners-3d1e8.firebaseapp.com/)
+
 
 ## Iteration Goals
 <ol>
@@ -53,7 +81,7 @@ In the next iteration we will do Testing to the software
 
 
 
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](../../issues) and [boards](../../projects)
 
 #### Total Estimation
 
