@@ -42,6 +42,7 @@ Here are some links to them:
 
 ## Team Roles
 Scrum Master : Adva
+
 Product Owner :Ayelet
 
 ## Task Management
