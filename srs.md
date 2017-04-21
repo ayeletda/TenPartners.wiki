@@ -225,10 +225,10 @@ A second major action for which the application was intended is a vote for the p
 |US9|Project Time Alert|As the main administrator I would like the members of "TenPartners" to be warned if they have not yet voted so they will rush to vote before the project will be deleted.|
 |US10|Deleting a project after a specified time|As the main administrator I would like that the project that spent two weeks in the system without anyone taking responsibility for it will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary space.|
 |US11|Deleting an unselected project| As the main administrator I would like that project that not have being choosen by more than 6 members will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary spaceor.|
-|US12|Viewing projects I own| ?????????????????????????????????????????????????????????? |
-|US13|Changing the cost of the project|As the main administrator I would like to be able to change the cost of the projects which I own so that?????|
-|US14|Changing the date of the project |As the main administrator I would like to be able to change the date of the projects which I own so that?????|
-|US15|Deleting a project by the owners|As the main administrator I would like to be able to delete projects which I own so that??????|
+|US12|Viewing projects I own| As one of the ten members of the group I want to see projects Which I took responsibility for to manage them effectively|
+|US13|Changing the cost of the project|As the main administrator I would like to be able to change the cost of the projects which I own so that I will be able to Raise or lower the price based on additional contributors or increase cost consumption for the specific project|
+|US14|Changing the date of the project |As the main administrator I would like to be able to change the date of the projects which I own so that I can change the date if there was a problem on the previous date|
+|US15|Deleting a project by the owners|As the main administrator I would like to be able to delete projects which I own so that If someone has offered an inappropriate project I will can delete it.|
 
 
 ## Environmental Requirements
