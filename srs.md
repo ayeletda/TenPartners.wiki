@@ -217,7 +217,7 @@ A second major action for which the application was intended is a vote for the p
 |US1|Web user authentication |As one of the ten members we need to have the ability to connect to the system by using a user name and password and to have the ability to use the "Remember me" option in order to keep our user in the app so we will sign in again in an easier way.|
 |US2|Viewing other people suggestions |As one of the ten members of the group I want to view other people suggestions for projects so that I can choose if I want to take responsibility for it.|
 |US3|Viewing stuff suggestions |As one of the ten members of the group I want to view stuff suggestions projects so that I can choose if I want to take responsibility for it.|
-|US4|Viewing past projects in ten partners |As one of the ten members of the group I want to view past projects so that I can choose if I want to take responsibility for it.|
+|US4|Viewing past projects in "TenPartners" |As one of the ten members of the group I want to view past projects so that I can choose if I want to take responsibility for it.|
 |US5|Filling out a project proposal form|As one of the ten members that want to propose idea for a new project I would like to suggest it in the application in a way that one of the ten members of the group will be able to decide if to manage it or not.|
 |US6|The project management|As one of the ten members of the group I want to suggest some project in a way that I will be in charge on the project if the project will selected.|
 |US7|Chat discussion about a project|As one of the ten members I want to have the ability to write and read in a chat about a specific project.|
