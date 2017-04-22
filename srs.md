@@ -222,7 +222,7 @@ A second major action for which the application was intended is a vote for the p
 |US6|The project management|As one of the ten members of the group I want to suggest some project in a way that I will be in charge on the project if the project will selected.|
 |US7|Chat discussion about a project|As one of the ten members I want to have the ability to write and read in a chat about a specific project.|
 |US8|Voting for a project|As one of the ten members of the group I want to get permission to vote for or against a project so that I can influence the decision whether to execute the project or not.|
-|US9|Project Time Alert|As the main administrator I would like the members of "TenPartners" to be warned if they have not yet voted so they will rush to vote before the project will be deleted.|
+|US9|Project time alert|As the main administrator I would like the members of "TenPartners" to be warned if they have not yet voted so they will rush to vote before the project will be deleted.|
 |US10|Deleting a project after a specified time|As the main administrator I would like that the project that spent two weeks in the system without anyone taking responsibility for it will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary space.|
 |US11|Deleting an unselected project| As the main administrator I would like that project that not have being choosen by more than 6 members will be deleted so that new projects will be discussed and projects that are not relevant will not take up any unnecessary spaceor.|
 |US12|Viewing projects I own| As one of the ten members of the group I want to see projects which I took responsibility for to manage them effectively|
