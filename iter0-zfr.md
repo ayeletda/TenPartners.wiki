@@ -89,9 +89,8 @@ In the next iteration we will do Testing to the software
 
 #### Screen shots
 
-Project Management Board iter0 first
-
-![Project Management Board iter0 first](http://up416.siz.co.il/up2/yjn2q2mwxinh.png)
+Project Management Board - Iter0 - start:
+![](https://github.com/Avia-Cheriker/pics-for-homworks/blob/master/project%20managment%20bord%20-%20FZ0%20-%20begin.PNG)
 
 ## Documentation
 Relevant docs. diagrams
