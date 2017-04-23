@@ -54,6 +54,8 @@
 
 :point_right: [User Interface Prototype](https://github.com/ayeletda/TenPartners/wiki/srs#user-interface-prototype)
 
+:point_right: [The client review](https://github.com/ayeletda/TenPartners/wiki/srs#the-client-review)
+
 
 
 ## Introduction
@@ -301,4 +303,14 @@ We do not have hardware requirements.
 [app code](https://github.com/ayeletda/TenPartners/tree/master/TenPartnersApp)
 
 
+## The client review
 
+"Just a few notes/questions on what i saw:
+- Authotization/login - will t only be using Google Auth or will there be other options (Facebook, LinkedIn, email/password)?
+- Maybe I don’t see these in the github spec but some functions that i think are important that we discussed:
+- The user who “nominated” (takes responsibility for) a project get’s a type of “admin” status for that project, whereby he/she gets the ability to set the a) budget b) participation price c) date for the project as it goes to vote
+- Some process for filtering / checking projects before they go onto the database - what did we decide about this in our meeting? Do we screen projects? Always? Only if they are suggested by outsiders / nonmembers?
+- A process for creating a new TenPartnership, for adding/removing individual members
+
+In general it looks great to me-
+Let me know if there are other open issues or things we need to decide on to move forward."
