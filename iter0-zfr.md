@@ -46,30 +46,30 @@ Finish the app screens
 
 Add the Functionality of:
 <ul>
-<li>US1.Web user Authentication - the login page </li>
-<li>US6.The project management</li>
-<li>US7.Chat discussion about a project</li>
-<li>US8.Voting for the project</li>
-<li>US12.Deleting an unselected project</li>
+<li>US1. Web user Authentication - the login page </li>
+<li>US6. The project management</li>
+<li>US7. Chat discussion about a project</li>
+<li>US8. Voting for the project</li>
+<li>US12. Deleting an unselected project</li>
 </ul>
 
 ### Iteration2:
 Add the Functionality of:
 <ul>
-<li>US2.Viewing other people suggestions</li>
-<li>US3.Viewing stuff suggestions</li>
-<li>US4.Viewing past projects in "TenPartners"</li>
-<li>US13.Viewing projects I own</li>
+<li>US2. Viewing other people suggestions</li>
+<li>US3. Viewing stuff suggestions</li>
+<li>US4. Viewing past projects in "TenPartners"</li>
+<li>US13. Viewing projects I own</li>
 </ul>
 
 ### Iteration3:
 <ul>
-<li>US5.Adding option to Fill out a project proposal form</li>
-<li>US10.Get project time alert</li>
-<li>US11.Deleting a project after two weeks</li>
-<li>US14.Adding to the administrator option to change the cost of the project</li>
-<li>US15.Adding to the administrator option to change the date of the project</li>
-<li>US16.Adding to the administrator option to delete a project</li>
+<li>US5. Adding option to Fill out a project proposal form</li>
+<li>US10. Get project time alert</li>
+<li>US11. Deleting a project after two weeks</li>
+<li>US14. Adding to the administrator option to change the cost of the project</li>
+<li>US15. Adding to the administrator option to change the date of the project</li>
+<li>US16. Adding to the administrator option to delete a project</li>
 </ul>
 
 ### Iteration4:
@@ -101,11 +101,11 @@ Relevant docs. diagrams
 In the next iteration we will Finish the app screens
 and add the Functionality of:
 <ul>
-<li>US1.Web user Authentication - the login page </li>
-<li>US6.The project management</li>
-<li>US7.Chat discussion about a project</li>
-<li>US8.Voting for the project</li>
-<li>US12.Deleting an unselected project</li>
+<li>US1. Web user Authentication - the login page </li>
+<li>US6. The project management</li>
+<li>US7. Chat discussion about a project</li>
+<li>US8. Voting for the project</li>
+<li>US12. Deleting an unselected project</li>
 </ul>
 
 Test scenarios: 
