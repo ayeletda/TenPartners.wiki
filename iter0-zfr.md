@@ -40,11 +40,6 @@ Here are some links to them:
 <li>Planning the first round using the Scram method</li>
 </ol>
 
-## Team Roles
-Scrum Master : Adva
-
-Product Owner :Ayelet
-
 ## Task Management
 ### Iteration1:
 Finish the app screens
