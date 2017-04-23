@@ -78,7 +78,7 @@ In the next iteration we will do Testing to the software
 
 
 
-#### links to [issues](../../issues) and [boards](../../projects)
+#### links to [issues](https://github.com/ayeletda/TenPartners/issues) and [boards](https://github.com/ayeletda/TenPartners/projects)
 
 #### Total Estimation
 
