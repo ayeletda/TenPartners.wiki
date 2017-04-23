@@ -3,13 +3,13 @@
 ## Iteration Goals
 Add the Functionality of:
 <ul>
-<li>US11.Delete a project after two weeks</li>
-<li>US12.Delete an unselected project</li>
-<li>US13.Add to the administrator option to change the cost of the project</li>
-<li>US14.Add to the administrator option to change the date of the project</li>
-<li>US15.Add to the administrator option to delete a project</li>
+<li>US5. Adding option to Fill out a project proposal form</li>
+<li>US10. Get project time alert</li>
+<li>US11. Deleting a project after two weeks</li>
+<li>US14. Adding to the administrator option to change the cost of the project</li>
+<li>US15. Adding to the administrator option to change the date of the project</li>
+<li>US16. Adding to the administrator option to delete a project</li>
 </ul>
-
 
 ## Team Roles
 Scrum Master : Hadas
