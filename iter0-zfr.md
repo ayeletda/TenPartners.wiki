@@ -115,23 +115,9 @@ Test scenarios:
 |---|------------|---------------------------------------------------------------|-------------------------------------|
 | 1 |Web user Authentication.|Login with valid user information.|Login to the system.|
 | 2 |Web user Authentication.|Login with invalid user information.| An error message appears on the screen due to the entry invalid user information.| 
-| 3 |Viewing other people suggestions.| Clicking the appropriate button for viewing suggestions that offered by other people.|Appropriate suggestions are displayed to the user (The corresponding screen is displayed).|
-| 4 |Viewing stuff suggestions.|Clicking the appropriate button for viewing suggestions that offered by people from the stuff.|Appropriate suggestions are displayed to the user (The corresponding screen is displayed).|
-| 5 |Viewing past projects in "TenPartners".|Clicking the appropriate button for viewing past projects in "TenPartners".| Appropriate projects are displayed to the user (The corresponding screen is displayed).|
-| 6 |Adding option to Fill out a project proposal form.| Clicking the appropriate button for filling out a project.|The appropriate form for filling out an offer appears.|
-| 7 |Adding option to Fill out a project proposal form.|Filling in the form with valid details.|Sending the form successfully to the organization.|
-| 8 |Adding option to Fill out a project proposal form.|Filling in the form with invalid details|An error message appears on the screen due to the entry invalid user information.|
-| 9 |The project management.|Clicking the appropriate button which makes it possible to take responsibility for a project.|The project is removed from the general proposal list, it appears in the list of projects that I own and in the list of projects that are candidates for selection.|
-|10|Chat discussion about a project.|Sending messages from 2 different users|Messages appear in each user's chat.|
-|11|Chat discussion about a project.|When there are messages in chat, we will disconnect from the app and reconnect.|The messages still appear.|
-|12|Voting for the project.|Clicking the appropriate button for voting for the project.|The number of clicks for the project increases by one.|
-|12|Voting for the project.|Clicking the appropriate button for voting against the project.|The number of clicks against  the project increases by one.|
-|13|Get project time alert.|Adjusts the clock on the computer to suitable times when an alarm should appears.|An alert appears.|
-|14|Deleting a project after two weeks.|Adjusts the clock on the computer two weeks after the project was brought up for discussion.|The project has been deleted from the proposed projects.|
-|15|Deleting an unselected project.|Adjusts the clock on the computer two weeks after the project was brought up for discussion.|The project has been deleted from the list of projects that are eligible for a vote.|
-|16|Viewing projects I own.|Clicking the appropriate button for viewing project I own.|Appropriate projects are displayed to the user (The corresponding screen is displayed).|
-|17|Adding to the administrator option to change the cost of the project.| Going to the list of projects I own and clicking the appropriate button for changing the cost of project.|A field to enter the new price appears.|
-|18|Adding to the administrator option to change the date of the projec.|Going to the list of projects I own and clicking the appropriate button for changing the date of project.|A field to enter the new date appears.|
-|19|Adding to the administrator option to delete a project.|Going to the list of projects I own and clicking the appropriate button for deleting project.|The project no more appears in the list of projecs I own.|
-
-
+| 4 |The project management.|Clicking the appropriate button which makes it possible to take responsibility for a project.|The project is removed from the general proposal list, it appears in the list of projects that I own and in the list of projects that are candidates for selection.|
+| 5 |Chat discussion about a project.|Sending messages from 2 different users|Messages appear in each user's chat.|
+| 6 |Chat discussion about a project.|When there are messages in chat, we will disconnect from the app and reconnect.|The messages still appear.|
+| 7 |Voting for the project.|Clicking the appropriate button for voting for the project.|The number of clicks for the project increases by one.|
+| 8 |Voting for the project.|Clicking the appropriate button for voting against the project.|The number of clicks against  the project increases by one.|
+| 9 |Deleting an unselected project.|Adjusts the clock on the computer two weeks after the project was brought up for discussion.|The project has been deleted from the list of projects that are eligible for a vote.|
