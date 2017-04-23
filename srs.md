@@ -54,7 +54,7 @@
 
 :point_right: [User Interface Prototype](https://github.com/ayeletda/TenPartners/wiki/srs#user-interface-prototype)
 
-:point_right: [The client review](https://github.com/ayeletda/TenPartners/wiki/srs#the-client-review)
+[**The client review**](https://github.com/ayeletda/TenPartners/wiki/srs#the-client-review)
 
 
 
