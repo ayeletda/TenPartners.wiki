@@ -68,7 +68,7 @@ Describe what characteristics of the system are planned to be tested and why it 
 
 ![CRC Cards](https://github.com/ayeletda/TenPartners/blob/master/CRC%20cards.png)
 
-![Class Diagrams](https://github.com/ayeletda/TenPartners/blob/master/Class%20Diagrams.png)
+![Class Diagram](https://github.com/ayeletda/TenPartners/blob/master/Class%20Diagram.png)
 
 ### Behaviour : Sequence and/or State Diagrams
 
