@@ -60,22 +60,43 @@ Describe what characteristics of the system are planned to be tested and why it 
 ## UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
+לכל אחד: האם התרשים ברור ופשוט? האם יש עקיבות לדרישות ולסיכונים? האם הוא מביא לידי ביטוי שיקולים שונים? רמת הפירוט בתיכון
+
+**עקיבות**: בהמשך למבוא, לכל דיאגראמה שבחרתם לשרטט בסעיפים הבאים הסבירו במידת הצורך את הרכיבים המופיעים בה ופרטו על אלו דרישות וסיכונים ממפרט הדרישות היא עונה. בד"כ יש להראות שכל הדרישות מכוסות ע"י התיכון, אך אנו נסתפק בעיקריות שבהן
+
 ### Deployment Diagram
 
 ![Deployment Diagram](https://github.com/ayeletda/TenPartners/blob/master/Deployment%20Diagram.png)
 
-### CRC Cards & Class Diagrams
+ספקו לפחות: דיאגראמת UML אחת המתארת את הרכיבים הפיסיים (כגון dll, exe, jar) שמתוכננים למוצר שלכם ואת סוג הממשקים ביניהם. את הדיאגרמות יש להכין במוצר ייעודי ל-UML, לשמור את תוכנו ולייצא ממנו תמונות של דיאגרמות הניתנות להצגה בויקי. בנוסף לתרשים יש לתאר בקצרה את הרכיבים השונים ולצרף דיון באשר לשיקולים העיקריים בבחירתם (ראו עקיבות לעיל).
 
-![CRC Cards](https://github.com/ayeletda/TenPartners/blob/master/CRC%20cards.png)
+בפרט דיאגרמה זו צריכה להיות מפורטת וטכנית יותר מאשר זו שהגשתם במשימה ראשונה של הצעת הפרויקט.
+
+XXXXXXXXXXXXXXXXXXXXXXXXX
+
+### CRC Cards & Class Diagrams
 
 ![Class Diagram](https://github.com/ayeletda/TenPartners/blob/master/Class%20Diagram.png)
 
+XXXXXXXXXXXXXXXXX
+
+![CRC Cards](https://github.com/ayeletda/TenPartners/blob/master/CRC%20cards.png)
+
+The main classes of the application are Admin, TenMember, BoardProject and ProjectForVote.
+
+XXXXXXXXXXXXXXXXX
+
 ### Behaviour : Sequence and/or State Diagrams
+
+The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.
 
 ![Sequence Diagram 1](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%201.png)
 
-![Sequence Diagram 1](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%202.png)
+This diagram shows the interaction between the user, the login screen and the DB, while performing login/logout.
 
+![Sequence Diagram 2](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%202.png)
+
+This diagram shows the interaction between the user, the chat screen and the DB, while performing writing a comment or watching existing ones.
 
 ### Persistence
 The tables (underline is a primary key):
