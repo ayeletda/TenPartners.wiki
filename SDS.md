@@ -66,11 +66,11 @@ Describe what characteristics of the system are planned to be tested and why it 
 
 ### CRC Cards & Class Diagrams
 
-ברמת מחלקות באפליקציה, להתמקד בשרת ובמחלקות שלו, 
+![CRC Cards](https://github.com/ayeletda/TenPartners/blob/master/CRC%20cards.png)
+
+![Class Diagrams](https://github.com/ayeletda/TenPartners/blob/master/Class%20Diagrams.png)
 
 ### Behaviour : Sequence and/or State Diagrams
-
-דיאגרמה אחת של התנהגות
 
 ![Sequence Diagram 1](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%201.png)
 
