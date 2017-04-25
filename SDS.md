@@ -16,9 +16,9 @@ We will design the various components of the system(DataBase, users, Design the 
 
 The document describe:
 <ol><li>Deployment Diagrams:</li>
-The Uml modeling describe the Physical components that are designed for our application and the type of interfaces between them.
+The Uml modeling describe the physical components that are designed for our application and the type of interfaces between them.
 <li>CRC Cards & Class/Object Diagrams:</li>
-Design "Chart" with 3-4 "CRC Cards" for the main classes in our app, a list of responsibilities and their relationships and also UML diagram describing the main relationships between the departments.
+Design "Chart" with 4 "CRC Cards" for the main classes in our app, a list of responsibilities and their relationships and also UML diagram describing the main relationships between the departments.
 <li>Sequence Diagrams:</li>
 Describes the interaction between the different parts of the system it will help us understand the functionality of the system.
 <li>Persistence</li>
@@ -58,45 +58,46 @@ Describe what characteristics of the system are planned to be tested and why it 
 - [[SDS Review Summary]]
 
 ## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
-
-לכל אחד: האם התרשים ברור ופשוט? האם יש עקיבות לדרישות ולסיכונים? האם הוא מביא לידי ביטוי שיקולים שונים? רמת הפירוט בתיכון
-
-**עקיבות**: בהמשך למבוא, לכל דיאגראמה שבחרתם לשרטט בסעיפים הבאים הסבירו במידת הצורך את הרכיבים המופיעים בה ופרטו על אלו דרישות וסיכונים ממפרט הדרישות היא עונה. בד"כ יש להראות שכל הדרישות מכוסות ע"י התיכון, אך אנו נסתפק בעיקריות שבהן
 
 ### Deployment Diagram
 
+The following diagram contains the physical components that are used in the application and the type of interfaces between them.
+
+- The user is a tenMember or admin.
+- The browser is for the user (to use the application).
+- The client side is implemented by angular 2.
+- The server side is implemented by json.
+- The DB contains the code, SQL tables and any new project or comment, added by the users.
+
 ![Deployment Diagram](https://github.com/ayeletda/TenPartners/blob/master/Deployment%20Diagram.png)
-
-ספקו לפחות: דיאגראמת UML אחת המתארת את הרכיבים הפיסיים (כגון dll, exe, jar) שמתוכננים למוצר שלכם ואת סוג הממשקים ביניהם. את הדיאגרמות יש להכין במוצר ייעודי ל-UML, לשמור את תוכנו ולייצא ממנו תמונות של דיאגרמות הניתנות להצגה בויקי. בנוסף לתרשים יש לתאר בקצרה את הרכיבים השונים ולצרף דיון באשר לשיקולים העיקריים בבחירתם (ראו עקיבות לעיל).
-
-בפרט דיאגרמה זו צריכה להיות מפורטת וטכנית יותר מאשר זו שהגשתם במשימה ראשונה של הצעת הפרויקט.
-
-XXXXXXXXXXXXXXXXXXXXXXXXX
 
 ### CRC Cards & Class Diagrams
 
+The main components of the application are users and projects.
+
+The main classes of the application are Admin and TenMember, that extend from user; and BoardProject and ProjectForVote, that extend from project.
+
+The following class diagram contains the attributes and methods of the classes and the shows the relations between the different classes.
+
 ![Class Diagram](https://github.com/ayeletda/TenPartners/blob/master/Class%20Diagram.png)
 
-XXXXXXXXXXXXXXXXX
+The following CRC cards contain the main classes of the application: Admin, TenMember, BoardProject and ProjectForVote.
+
+These classes implement the most of the requirements and implement many methods.
 
 ![CRC Cards](https://github.com/ayeletda/TenPartners/blob/master/CRC%20cards.png)
-
-The main classes of the application are Admin, TenMember, BoardProject and ProjectForVote.
-
-XXXXXXXXXXXXXXXXX
 
 ### Behaviour : Sequence and/or State Diagrams
 
 The following sequence diagrams show the interaction between different parts of the system while performing some functionalities.
 
+The following diagram shows the interaction between the user, the login screen and the DB, while performing login/logout.
+
 ![Sequence Diagram 1](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%201.png)
 
-This diagram shows the interaction between the user, the login screen and the DB, while performing login/logout.
+The following diagram shows the interaction between the user, the chat screen and the DB, while performing writing a comment or watching existing ones.
 
 ![Sequence Diagram 2](https://github.com/ayeletda/TenPartners/blob/master/Sequence%20Diagram%202.png)
-
-This diagram shows the interaction between the user, the chat screen and the DB, while performing writing a comment or watching existing ones.
 
 ### Persistence
 The tables (underline is a primary key):
@@ -107,9 +108,7 @@ ERD diagram:
 
 ### Non-functional Requirements
 
-לא פונקציונליות
-ארכיטקטורה לעונה על דרישות לא פונקציונליות, למשל ציור של שרת יכול להראות שהאפליקציה בווב גם בלי שתהיה כך..
-
+The deployment diagram implements the requirement of being a web application.
 
 ### Risk Management
 
