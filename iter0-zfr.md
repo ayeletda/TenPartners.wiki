@@ -76,6 +76,10 @@ In the next iteration we will do Testing to the software
 Project Management Board - Iter0 - start:
 ![](https://github.com/Avia-Cheriker/pics-for-homworks/blob/master/project%20managment%20bord%20-%20FZ0%20-%20begin.PNG)
 
+Project Management Board - Iter0 - fin:
+![](http://up416.siz.co.il/up2/nbj5ijgqmn5d.png)
+
+
 ## Documentation
 Relevant docs. diagrams
 
