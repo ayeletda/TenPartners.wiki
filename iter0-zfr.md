@@ -1,9 +1,5 @@
 # Iteration 0 - Zero Feature Release
 
-
-צרפו קישור להפצת אב-הטיפוס שלכם. בשלב זה ההפציה יכולה להיות מסך פשוט עם מידע ראשוני על הפרויקט, אך מומלץ להתחיל לבדוק טכנולוגיות נוספות נדרשות. במידת הצורך פרטו בעמוד ה-ZFR את תכולות אב הטיפוס.
-
-
 The application's screens:
 
 1. login
@@ -22,14 +18,7 @@ The application's screens:
 
 The prototype includes some of the screens.
 
-Here are some links to them:
-
-קישור להפצת אב טיפוס להוסיף בסוגריים
-
- ▫️  [Home page]()
-
- ▫️  [Login page](https://tenpartners-3d1e8.firebaseapp.com/)
-
+Here is a link to the [Login page](https://tenpartners-3d1e8.firebaseapp.com/)
 
 ## Iteration Goals
 <ol>
