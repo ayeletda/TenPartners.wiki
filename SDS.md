@@ -12,7 +12,6 @@ We will design the various components of the system(DataBase, users, Design the 
 <li>Check the correctness of the structure</li>
 </ul>
 
-## לא למחוק לי בבקשה את העברית - לא לשכוח לתקן את הנקודות הבאות לפי השרטוטים
 
 The document describe:
 <ol><li>Deployment Diagrams:</li>
