@@ -4,17 +4,19 @@ The application's screens:
 
 1. login
 
-2. "home page"- the DB- all the projects (for searching or adding comments about old projects)
+2. "home page"
 
-3. settings
+3. board- pulled projects
 
-4. adding a project (a form)
+4. projects for voting (with status and chat)
 
-5. board- pulled projects
+5. my projects (the user's own projects)
 
-6. projects for voting (with status and chat)
+Optional:
 
-7. my projects (the user's own projects)
+6. DB- all the projects (for searching or adding comments about old projects)
+
+7. adding a project (a form)
 
 The prototype includes some of the screens.
 
