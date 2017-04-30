@@ -32,7 +32,7 @@ Here is a link to the [Login page](https://tenpartners-3d1e8.firebaseapp.com/)
 </ol>
 
 ## Group roles
-
+Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 ### Iteration1:
