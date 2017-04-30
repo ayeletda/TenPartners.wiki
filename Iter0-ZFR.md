@@ -31,6 +31,9 @@ Here is a link to the [Login page](https://tenpartners-3d1e8.firebaseapp.com/)
 <li>Planning the first round using the Scram method</li>
 </ol>
 
+## Group roles
+
+
 ## Task Management
 ### Iteration1:
 Finish the app screens
@@ -102,17 +105,3 @@ and add the Functionality of:
 <li>US8. Voting for the project</li>
 <li>US12. Deleting an unselected project</li>
 </ul>
-
-Test scenarios: 
-
-
-| # | User-Story | Test description | Expected result |
-|---|------------|---------------------------------------------------------------|-------------------------------------|
-| 1 |Web user Authentication.|Login with valid user information.|Login to the system.|
-| 2 |Web user Authentication.|Login with invalid user information.| An error message appears on the screen due to the entry invalid user information.| 
-| 4 |The project management.|Clicking the appropriate button which makes it possible to take responsibility for a project.|The project is removed from the general proposal list, it appears in the list of projects that I own and in the list of projects that are candidates for selection.|
-| 5 |Chat discussion about a project.|Sending messages from 2 different users|Messages appear in each user's chat.|
-| 6 |Chat discussion about a project.|When there are messages in chat, we will disconnect from the app and reconnect.|The messages still appear.|
-| 7 |Voting for the project.|Clicking the appropriate button for voting for the project.|The number of clicks for the project increases by one.|
-| 8 |Voting for the project.|Clicking the appropriate button for voting against the project.|The number of clicks against  the project increases by one.|
-| 9 |Deleting an unselected project.|Adjusts the clock on the computer two weeks after the project was brought up for discussion.|The project has been deleted from the list of projects that are eligible for a vote.|
