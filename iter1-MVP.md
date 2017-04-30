@@ -15,9 +15,7 @@ Add the Functionality of:
 
 
 ## Team Roles
-Scrum Master : Avia
-
-Product Owner :Hadas
+Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
