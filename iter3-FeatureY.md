@@ -12,9 +12,7 @@ Add the Functionality of:
 </ul>
 
 ## Team Roles
-Scrum Master : Hadas
-
-Product Owner :Adva
+Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
