@@ -4,9 +4,7 @@
 Testing software
 
 ## Team Roles
-Scrum Master :Avia
-
-Product Owner :Racheli
+Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
