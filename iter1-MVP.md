@@ -44,13 +44,3 @@ In the next iteration we will Add the Functionality of:
 <li>US4. Viewing past projects in "TenPartners"</li>
 <li>US13. Viewing projects I own</li>
 </ul>
-
-Test scenarios:
-
-
-| # | User-Story | Test description | Expected result |
-|---|------------|---------------------------------------------------------------|-------------------------------------|
-| 1 |Viewing other people suggestions.| Clicking the appropriate button for viewing suggestions that offered by other people.|Appropriate suggestions are displayed to the user (The corresponding screen is displayed).|
-| 2 |Viewing stuff suggestions.|Clicking the appropriate button for viewing suggestions that offered by people from the stuff.|Appropriate suggestions are displayed to the user (The corresponding screen is displayed).|
-| 3 |Viewing past projects in "TenPartners".|Clicking the appropriate button for viewing past projects in "TenPartners".| Appropriate projects are displayed to the user (The corresponding screen is displayed).|
-| 4 |Viewing projects I own.|Clicking the appropriate button for viewing project I own.|Appropriate projects are displayed to the user (The corresponding screen is displayed).|
