@@ -87,6 +87,10 @@ Project Management Board - Iter0 - fin:
 
 ## Documentation
 Relevant docs. diagrams
+### [User Manual](../../wiki/user-manual)
+
+### [Developers Manual](../../wiki/developers-manual)
+
 
 ## Meeting Summaries
 
