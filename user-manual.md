@@ -25,7 +25,7 @@ The app has three main pages:
 
 **Board**: the suggested projects that no tenmember has yes taken charge of. You can choose projects to manage.
 
-**Voting**: all the projects that have management and waiting to the decision if execute them or not. By clicking on a project, a window opens with a general description of the project. You can vote for or against this projects. Before deciding what what to vote for, you can ask questions and discuss the project details with the others members in the project chat.
+**Voting**: all the projects that have management and waiting to the decision if execute them or not. By clicking on a project, a window opens with a general description of the project. You can vote for or against this projects. Before deciding what to vote for, you can ask questions and discuss the project details with the others members in the project chat.
 
 **My projects**: all the projects that you choose to manage. You can see and change the price or the date of each project, or cancel your management.
 
