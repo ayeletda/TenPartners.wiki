@@ -4,6 +4,8 @@ Our web application supposed to manage the process of the tenpartners’ evaluat
 Each tenpartnership will have its own dedicated collaboration site.
 
 ### How to install & use the application?
+**Important note**: this app made for people who got permission to be in tenpartners group. They know the goals of the organisation and the app goal.
+
 This is a web application, so nothing need to be installed.
 To use the application, you will need an account (free, issued by Tenpartners to each of the ten local members upon formation of the local tenpartnership) to log in (that corresponds to the email that we have for you).
 The site is password protected and only the ten members of the tenpartnership will have access to that tenpartnership’s site.
@@ -16,13 +18,20 @@ mail address: 1
 
 password: 1
 
-Afterwords, you can see the home page and navigate to other 4 pages:
+The app has three main pages:
 - board
 - voting
 - my projects
-- new project
 
-From each page you can return to the home page and also open the settings menu.
+**Board**: the suggested projects that no tenmember has yes taken charge of. You can choose projects to manage.
+
+**Voting**: all the projects that have management and waiting to the decision if execute them or not. By clicking on a project, a window opens with a general description of the project. You can vote for or against this projects. Before deciding what what to vote for, you can ask questions and discuss the project details with the others members in the project chat.
+
+**My projects**: all the projects that you choose to manage. You can see and change the price or the date of each project, or cancel your management.
+
+After log-in, you are taken directly to the projects board.
+
+From each page, you can easily navigate to all the other pages or create a new project by pressing the appropriate button at the bottom of the page, and also open the settings menu (by clicking the profile picture at the top of the page).
 
 ### How to Report bugs?
 For report any bugs issue or any other problem with the application, please contact with the Master Database.
