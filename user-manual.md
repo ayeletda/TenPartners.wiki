@@ -31,7 +31,7 @@ The app has three main pages:
 
 After log-in, you are taken directly to the projects board.
 
-From each page, you can easily navigate to all the other pages or create a new project by pressing the appropriate button at the bottom of the page, and also open the settings menu (by clicking the profile picture at the top of the page).
+From each page, you can easily navigate to all the other pages or create a new project by pressing the appropriate button at the bottom of the page, and also open the settings menu (by clicking on your profile picture at the top of the page).
 
 ### How to Report bugs?
 For report any bugs issue or any other problem with the application, please contact with the Master Database.
