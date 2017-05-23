@@ -66,9 +66,9 @@ Add the Functionality of:
 However, we didn’t manage to make the planned points into this round:
 לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
 
-Also, as we have described [[here]] we are going to change our designed in accordance to the changing requests of the client.
+Also, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
 
-What worked good and what worked less good this iteration:
+**What worked good and what worked less good this iteration:**
 
 As for now, we need to change many things in our application. About the function, because we haven’t finished it yet, we haven’t made any check ups that we will do next iteration.
 
@@ -78,9 +78,9 @@ So far our team works phenomenal. We are all work together as one in the develop
 
 What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and get to get together and designed together so that everyone could agree on the designing style. 
 
-Project progress:  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [[XXXXX]] that some of the things that were done at this iteration we must repeat in the next one.
+**Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summaries](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries) that some of the things that were done at this iteration we must repeat in the next one.
 
-The screens in the end of this iteration:
+**The screens in the end of this iteration:**
 להוסיף צילומים של מה שהיה
 
 TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
