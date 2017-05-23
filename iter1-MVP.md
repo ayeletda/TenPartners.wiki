@@ -2,7 +2,7 @@
 
 ## Iteration Goals
 
-Finish the app screens
+Finish the app screens.
 
 Add the Functionality of:
 <ul>
@@ -19,11 +19,16 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](../milestones/Iteration0%20-%20ZFR) and [boards](https://github.com/ayeletda/TenPartners/projects/1).
 
 #### Total Estimation
 
 #### Screen shots
+
+Project Management Board - Iter1 - start:
+![](http://www.up2me.co.il/images/46254809.jpg)
+
+Project Management Board - Iter1 - fin:
 
 ## Documentation
 Relevant docs. diagrams
@@ -34,7 +39,7 @@ Relevant docs. diagrams
 
 ### Process, Methods & Tools
 
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [iter2-FeatureX](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
 In the next iteration we will Add the Functionality of:
 <ul>
 <li>US2. Viewing other people suggestions</li>
