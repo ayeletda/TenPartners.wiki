@@ -50,6 +50,46 @@ In conclusion, the new screens that we will have to redesign in the next iterati
 
 ## Retrospective
 
+[Iter1 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#screen-shots)
+
+We have designed all the screens as plan. Likewise the login is connected to database and also to the chat. Meaning we accomplished the points:
+Add the Functionality of:
+<ul>
+<li>US1. Web user Authentication - the login page </li>
+<li>US6. The project management</li>
+<li>US7. Chat discussion about a project</li>
+<li>US8. Voting for the project</li>
+<li>US12. Deleting an unselected project</li>
+<li>US1. Home page </li>
+</ul>
+
+However, we didn’t manage to make the planned points into this round:
+לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
+
+Also, as we have described [[here]] we are going to change our designed in accordance to the changing requests of the client.
+
+What worked good and what worked less good this iteration:
+
+As for now, we need to change many things in our application. About the function, because we haven’t finished it yet, we haven’t made any check ups that we will do next iteration.
+
+For improve the next iterations we will "enter" to the client mind and we shall focus on unity and simplicity. Plus, we shall try to meet him soon as can be for approval before we continue the development and that’s for narrowing down the unpredictable changes.
+
+So far our team works phenomenal. We are all work together as one in the develop. We have a whattsapp group plus we get together, face to face.
+
+What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and get to get together and designed together so that everyone could agree on the designing style. 
+
+Project progress:  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [[XXXXX]] that some of the things that were done at this iteration we must repeat in the next one.
+
+The screens in the end of this iteration:
+להוסיף צילומים של מה שהיה
+
+TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
+
+We still learning how to work with angular and how to connect with the database and take out the information. We continue study how to do all those things and hopefully stay attach to the time that has giving to this project.
+
+[TODO חוות דעת שהתקבלה מהלקוח על תוצרי הסבב והערות שלו על מצגת סיום הסבב.]
+[TODO יישום נושאים נלמדים בקורס (ראו סעיף ‎6)]----- חשוב!!!
+
 ### Process, Methods & Tools
 
 ## Next [iter2-FeatureX](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
