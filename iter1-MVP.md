@@ -29,6 +29,7 @@ Project Management Board - Iter1 - start:
 ![](http://www.up2me.co.il/images/46254809.jpg)
 
 Project Management Board - Iter1 - fin:
+![](http://www.up2me.co.il/images/5052321.jpg)
 
 ## Documentation
 Relevant docs. diagrams
