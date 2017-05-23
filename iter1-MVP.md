@@ -38,9 +38,13 @@ Relevant docs. diagrams
 
 Summing up the meeting with the client:
 At the meeting with the client, we presented to him all the documents that we designed: login page, home page and a voting page that includes the project details, a chat and voting for each project, a bored that contains projects that haven't been selected to manage, and my project page. As for the function such as the login, the chat who's in the voting page and home page that already worked.
+
 After a long discussion of each of the presented screens, the client decided to give up on the homepage and after logging in, the user would go directly to the board/the voting page, so instead of a home page it was decided to create a footer that  will allow direct passage between the various pages.
+
 We were also required to re-design the screens in a more uniform design in terms of color, structure and user comfort.
+
 In addition, we need to create the project proposal form by ourselves, and it will also be easy to access from the footer.
+
 In conclusion, the new screens that we will have to redesign in the next iteration would be: login, which will include more user-accessible access, but via Facebook, Twitter or LinkedIn, the board, the voting page, my projects page, and a form to fill out the project proposal.
 
 
