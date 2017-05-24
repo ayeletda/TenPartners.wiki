@@ -69,7 +69,8 @@ Add the Functionality of:
 </ul>
 
 However, we didn’t manage to make the planned points into this iteration:
-לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
+
+# לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
 
 Also, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
 
@@ -87,6 +88,10 @@ What worked less good its that each one of us designed in a completely different
 
 **The screens in the end of this iteration:**
 
+Home page:
+
+![](http://www.up2me.co.il/images/13262615.jpg)
+
 Board:
 
 ![](http://www.up2me.co.il/images/20545331.jpg)
@@ -99,16 +104,20 @@ My projects:
 
 ![](http://www.up2me.co.il/images/56075689.jpg)
 
-TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
+# TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
 
 We still learning how to work with angular and how to connect with the database and take out the information. We continue study how to do all those things and hopefully stay attach to the time that has giving to this project.
 
-[TODO חוות דעת שהתקבלה מהלקוח על תוצרי הסבב והערות שלו על מצגת סיום הסבב.]
-[TODO יישום נושאים נלמדים בקורס (ראו סעיף ‎6)]----- חשוב!!!
+# [TODO חוות דעת שהתקבלה מהלקוח על תוצרי הסבב והערות שלו על מצגת סיום הסבב.]
+
+# [TODO יישום נושאים נלמדים בקורס (ראו סעיף ‎6)]----- חשוב!!!
 
 ### Process, Methods & Tools
 
+# צריך לעשות- לא ככ הבנתי מה לכתוב פה
+
 ## Next [iter2-](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
+# לעדכן+לתת שם לאיטרציה שלמעלה
 In the next iteration we will Add the Functionality of:
 <ul>
 <li>US2. Viewing other people suggestions</li>
