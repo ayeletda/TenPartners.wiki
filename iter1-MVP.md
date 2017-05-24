@@ -23,6 +23,8 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 #### Total Estimation
 
+Three weeks.
+
 #### Screen shots
 
 Project Management Board - Iter1 - start:
@@ -32,7 +34,10 @@ Project Management Board - Iter1 - fin:
 ![](http://www.up2me.co.il/images/5052321.jpg)
 
 ## Documentation
-Relevant docs. diagrams
+
+[deployment-diagram](https://github.com/ayeletda/TenPartners/wiki/sds#deployment-diagram)
+
+[sequence-diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#behaviour--sequence-andor-state-diagrams)
 
 ## Meeting Summaries
 
