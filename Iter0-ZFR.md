@@ -98,7 +98,7 @@ Relevant docs. diagrams
 
 ### Process, Methods & Tools
 
-## Next [Iter1-MVP-XXX](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP) Planning
+## Next [Iter1-MVP](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP) Planning
 
 In the next iteration we will Finish the app screens
 and add the Functionality of:
