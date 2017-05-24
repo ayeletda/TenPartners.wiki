@@ -103,7 +103,7 @@ We still learning how to work with angular and how to connect with the database 
 
 ### Process, Methods & Tools
 
-## Next [iter2-FeatureX](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
+## Next [iter2-](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
 In the next iteration we will Add the Functionality of:
 <ul>
 <li>US2. Viewing other people suggestions</li>
