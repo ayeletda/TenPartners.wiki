@@ -63,7 +63,7 @@ Add the Functionality of:
 <li>US1. Home page </li>
 </ul>
 
-However, we didn’t manage to make the planned points into this round:
+However, we didn’t manage to make the planned points into this iteration:
 לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
 
 Also, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
@@ -81,7 +81,18 @@ What worked less good its that each one of us designed in a completely different
 **Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summaries](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries) that some of the things that were done at this iteration we must repeat in the next one.
 
 **The screens in the end of this iteration:**
-להוסיף צילומים של מה שהיה
+
+Board:
+
+![](http://www.up2me.co.il/images/20545331.jpg)
+
+Voting for the project:
+
+![](http://www.up2me.co.il/images/21069019.jpg)
+
+My projects:
+
+![](http://www.up2me.co.il/images/56075689.jpg)
 
 TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
 
