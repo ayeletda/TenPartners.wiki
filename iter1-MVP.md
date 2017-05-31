@@ -31,7 +31,7 @@ Project Management Board - Iter1 - start:
 ![](http://www.up2me.co.il/images/46254809.jpg)
 
 Project Management Board - Iter1 - fin:
-![](http://www.up2me.co.il/images/5052321.jpg)
+![](http://www.up2me.co.il/images/70336176.jpg)
 
 ## Documentation
 
@@ -64,14 +64,13 @@ We have designed all the screens as plan. Likewise the login is connected to dat
 Add the Functionality of:
 <ul>
 <li>US1. Web user Authentication - the login page </li>
-<li>US6. The project management</li>
 <li>US7. Chat discussion about a project</li>
-<li>US8. Voting for the project</li>
-<li>US12. Deleting an unselected project</li>
 <li>US1. Home page </li>
 </ul>
 
 However, we didn’t manage to make the planned points into this iteration:
+<li>US6. The project management</li>
+<li>US8. Voting for the project</li>
 <li>US12. Deleting an unselected project</li>
 (We might not accomplish the fonctions next, only if there will be spare time)
 
