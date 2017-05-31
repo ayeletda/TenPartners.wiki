@@ -58,6 +58,9 @@ In conclusion, the new screens that we will have to redesign in the next iterati
 [Iter1 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#screen-shots)
 
 We have designed all the screens as plan. Likewise the login is connected to database and also to the chat. Meaning we accomplished the points:
+<ul>
+<li>Finish the app screens</li>
+</ul>
 Add the Functionality of:
 <ul>
 <li>US1. Web user Authentication - the login page </li>
@@ -69,8 +72,10 @@ Add the Functionality of:
 </ul>
 
 However, we didn’t manage to make the planned points into this iteration:
+<li>US12. Deleting an unselected project</li>
+(We might not accomplish the fonctions next, only if there will be spare time)
 
-# לעשות את זה.. מה הספקנו מהנקודות שתכננו ומה לא
+Plus, as it seems, we gonna need re-doing few things (more in the rest of the iteration).
 
 Also, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
 
@@ -104,24 +109,59 @@ My projects:
 
 ![](http://www.up2me.co.il/images/56075689.jpg)
 
-# TODOאלו סיכונים עדיין קיימים? מהי תכנית ההתמודדות איתם?]
+### The exciting risks and the ways of dealing with them:
 
-We still learning how to work with angular and how to connect with the database and take out the information. We continue study how to do all those things and hopefully stay attach to the time that has giving to this project.
+The [risks table](https://github.com/ayeletda/TenPartners/wiki/sds#risk-management-1) is still valid.
 
-# [TODO חוות דעת שהתקבלה מהלקוח על תוצרי הסבב והערות שלו על מצגת סיום הסבב.]
+The risks that turned out as less relevant because the odds to excit are smaller than the 1st view are:
 
-# [TODO יישום נושאים נלמדים בקורס (ראו סעיף ‎6)]----- חשוב!!!
+#1. project's budgeted resources (like money) are not enough: our client made it clear in one of the meetings that we have the required budget to the app development and exciting.
+
+#5. A complicated user interface to use: the client demands were a friendly app that is comfortable as much as it can be  for the user.
+
+#7. One of the crew members leaves: consider the requirements of the project in this course, we knew beforehand that the risk is very low. now, that we are in a progress stage in the development, there’s none risks at all.
+
+The rest of the risks whom are in the table are still relevant and dealing ways are still the same as in the original bar:
+
+#2. The application doesn't meet the customer's requirements.
+
+#3. The customer change requirements.	
+
+#4. Lower application performance – Problems and mismatch as a result of the updated versions of operating systems.
+
+#6. Development time estimates were wrong.
+
+#8. The application doesn't handle with the load.
+
+#9. Lack of knowledge in software so that we can't implement features.
+
+#10. Unfamiliarity with the development environment.
+
+### Implementation of topics taught in the course:
+
+In Lecture 5 - Evaluation and planning, we have talked on few things that would assist us in this iteration: 
+<ul>
+<li>Presenting main scenario and doing something that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.</li>
+<li>We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organise for us the main scenarios and realise them better.</li>
+<li>We learned that choosing on what to work before preferring: because on our project the requirements are high and includes a lot function and details, what we learned in the lecture helped us realise according to the client preferences in which requirements its important to begin and what to do next, according to the project time.</li>
+<li>In additon, to realise the continuation of the activity and decide what are the actions that we gonna take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.</li>
+</ul>
 
 ### Process, Methods & Tools
 
-# צריך לעשות- לא ככ הבנתי מה לכתוב פה
+We use angular as our develop environment: we work on a our personal computers and merge them with the code.
 
-## Next [iter2-](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
-# לעדכן+לתת שם לאיטרציה שלמעלה
-In the next iteration we will Add the Functionality of:
+We still learning how to work with angular and how to connect with the database and take out the information. We continue study how to do all those things and hopefully stay attach to the time that has giving to this project.
+
+## Next [iter2- Corrections](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
+In the next iteration, we will fix the screens:
 <ul>
-<li>US2. Viewing other people suggestions</li>
-<li>US3. Viewing stuff suggestions</li>
-<li>US4. Viewing past projects in "TenPartners"</li>
-<li>US13. Viewing projects I own</li>
+<li>Submitted projects</li>
+<li>Voting to projects</li>
+<li>My projects</li>
+<li>Master DB</li>
+</ul>
+In addition, we will create the screen:
+<ul>
+<li>Submit project</li>
 </ul>
