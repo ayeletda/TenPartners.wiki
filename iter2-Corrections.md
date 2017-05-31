@@ -25,6 +25,8 @@ Two weeks.
 
 Project Management Board - Iter2 - start:
 
+![](http://www.up2me.co.il/images/70336176.jpg)
+
 
 Project Management Board - Iter2 - fin:
 ### להוסיף בסוף
