@@ -42,6 +42,36 @@ Project Management Board - Iter2 - fin:
 
 ## Retrospective
 
+### חסר- צריך להשלים...
+
+
+#### The screens in the end of this iteration:
+
+Login:
+
+![](http://www.up2me.co.il/images/42873317.jpg)
+
+Voting in progress:
+
+![](http://www.up2me.co.il/images/49971532.jpg)
+
+My projects:
+
+![](http://www.up2me.co.il/images/5928076.jpg)
+
+Submitted projects:
+
+![](http://www.up2me.co.il/images/51093322.jpg)
+
+Master DB:
+
+![](http://www.up2me.co.il/images/66139092.jpg)
+
+Submit project:
+
+![](http://www.up2me.co.il/images/56918152.jpg)
+
+
 ### Process, Methods & Tools
 
 We learned how to use farebase and storage our data, how to add a project and edit his data or delete it. 
