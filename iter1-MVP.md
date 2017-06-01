@@ -1,5 +1,28 @@
 # Iteration 1
 
+
+
+## Table of Contents
+
+[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#iteration-goals)
+
+[**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#team-roles)
+
+[**Task Management**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#task-management)
+
+:point_right: [links to issues and boards](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#links-to-issues-and-boards)
+
+:point_right: [Total Estimation](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#total-estimation)
+
+:point_right: [Screen shots](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#screen-shots)
+
+[**Documentation**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#documentation)
+
+[**Meeting Summary**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary)
+
+[**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#retrospective)
+
+
 ## Iteration Goals
 
 Finish the app screens.
@@ -96,7 +119,7 @@ In addition, as it seems, we gonna need re-doing few things (more in the rest of
 
 Moreover, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary), we are going to change our designed in accordance to the changing requests of the client.
 
-**What worked good and what worked less good this iteration:**
+#### What worked good and what worked less good this iteration:
 
 As for now, we need to change many things in our application. About the function, because we haven’t finished it yet, we haven’t made any check ups that we will do next iteration.
 
@@ -106,9 +129,10 @@ So far our team works phenomenal. We are all work together as one in the develop
 
 What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and designed together so that everyone could agree on the designing style. 
 
-**Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summary](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary) that some of the things that were done at this iteration we must repeat in the next one.
+#### Project progress:
+To stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summary](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary) that some of the things that were done at this iteration we must repeat in the next one.
 
-**The screens in the end of this iteration:**
+#### The screens in the end of this iteration:
 
 Home page:
 
@@ -126,7 +150,7 @@ My projects:
 
 ![](http://www.up2me.co.il/images/56075689.jpg)
 
-### The exciting risks and the ways of dealing with them:
+#### The exciting risks and the ways of dealing with them:
 
 The [risks table](https://github.com/ayeletda/TenPartners/wiki/sds#risk-management-1) is still valid.
 
@@ -154,7 +178,7 @@ The rest of the risks whom are in the table are still relevant and dealing ways 
 
 #10. Unfamiliarity with the development environment.
 
-### Implementation of topics taught in the course:
+## Implementation of topics taught in the course:
 
 In Lecture 5 - Evaluation and planning, we have talked on few things that would assist us in this iteration: 
 <ul>
@@ -164,7 +188,7 @@ In Lecture 5 - Evaluation and planning, we have talked on few things that would 
 <li>In additon, to realise the continuation of the activity and decide what are the actions that we gonna take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.</li>
 </ul>
 
-### Process, Methods & Tools
+## Process, Methods & Tools
 
 We use angular as our develop environment: we work on a our personal computers and merge them with the code.
 
