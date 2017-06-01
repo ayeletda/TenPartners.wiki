@@ -43,18 +43,31 @@ Project Management Board - Iter1 - fin:
 
 [Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
 
-## Meeting Summaries
+## Meeting Summary
 
 Summing up the meeting with the client:
-At the meeting with the client, we presented to him all the documents that we designed: login page, home page and a voting page that includes the project details, a chat and voting for each project, a bored that contains projects that haven't been selected to manage, and my project page. As for the function such as the login, the chat who's in the voting page and home page that already worked.
 
-After a long discussion of each of the presented screens, the client decided to give up on the homepage and after logging in, the user would go directly to the board/the voting page, so instead of a home page it was decided to create a footer that  will allow direct passage between the various pages.
+At the meeting with the clien we presented him all the pages that we designed: 
+* a login page.
+* an home page.
+* a bord page, a voting page (which includes project's details, a chat and a voting for each project).
+* a bored that contains projects that haven't been selected to manage.
+* an user's projects page.
+ 
+We also presented him functionalities we have implemented such as the login, chat which's in the voting page and home page that already worked.
+
+After a long discussion of each of the presented screens, the client decided to give up on the homepage and after logging in, the user would go directly to the board/the voting page (he didn't decide), so instead of a home page it was decided to create a footer that  will allow direct passage between the various pages.
 
 We were also required to re-design the screens in a more uniform design in terms of color, structure and user comfort.
 
-In addition, we need to create the project proposal form by ourselves, and it will also be easy to access from the footer.
+In addition, the client added a requirement that we will create the project proposal form by ourselves, and allow access to it by the footer.
 
-In conclusion, the new screens that we will have to redesign in the next iteration would be: login, which will include more user-accessible access, but via Facebook, Twitter or LinkedIn, the board, the voting page, my projects page, and a form to fill out the project proposal.
+In conclusion, the new screens that we will have to redesign in the next iteration would be:
+* Login, which will include more user-accessible access, but via Facebook, Twitter or LinkedIn.
+* board.
+* voting page.
+* User's projects page.
+* A form to fill out the project proposal.
 
 
 ## Retrospective
@@ -76,21 +89,22 @@ However, we didn’t manage to make the planned points into this iteration:
 <li>US6. The project management</li>
 <li>US8. Voting for the project</li>
 <li>US12. Deleting an unselected project</li>
+
 (We might not accomplish the fonctions next, only if there will be spare time)
 
-Plus, as it seems, we gonna need re-doing few things (more in the rest of the iteration).
+In addition, as it seems, we gonna need re-doing few things (more in the rest of the iteration).
 
-Also, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
+Moreover, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
 
 **What worked good and what worked less good this iteration:**
 
 As for now, we need to change many things in our application. About the function, because we haven’t finished it yet, we haven’t made any check ups that we will do next iteration.
 
-For improve the next iterations we will "enter" to the client mind and we shall focus on unity and simplicity. Plus, we shall try to meet him soon as can be for approval before we continue the development and that’s for narrowing down the unpredictable changes.
+For improve the next iterations we will get into his head and we shall focus on unity and simplicity. In addition, we shall try to meet him soon as can be for approval before we continue the development and that’s for narrowing down the unpredictable changes.
 
-So far our team works phenomenal. We are all work together as one in the develop. We have a whattsapp group plus we get together, face to face.
+So far our team works phenomenal. We are all work together as one in the develop. We have a whattsapp group and we get together, face to face.
 
-What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and get to get together and designed together so that everyone could agree on the designing style. 
+What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and designed together so that everyone could agree on the designing style. 
 
 **Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summaries](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries) that some of the things that were done at this iteration we must repeat in the next one.
 
