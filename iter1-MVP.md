@@ -39,6 +39,10 @@ Project Management Board - Iter1 - fin:
 
 [sequence-diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#behaviour--sequence-andor-state-diagrams)
 
+[User Manual](https://github.com/ayeletda/TenPartners/wiki/user-manual)
+
+[Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
+
 ## Meeting Summaries
 
 Summing up the meeting with the client:
