@@ -22,6 +22,20 @@
 
 [**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#retrospective)
 
+:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration)
+
+:point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#project-progress)
+
+:point_right: [The screens in the end of this iteration](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-screens-in-the-end-of-this-iteration)
+
+:point_right: [The exciting risks and the ways of dealing with them](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-exciting-risks-and-the-ways-of-dealing-with-them)
+
+[**Implementation of topics taught in the course**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#implementation-of-topics-taught-in-the-course)
+
+[**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#process-methods--tools)
+
+[**Next iter2- Corrections Planning**](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#next-iter2--corrections-planning)
+
 
 ## Iteration Goals
 
