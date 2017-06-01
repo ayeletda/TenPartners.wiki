@@ -152,7 +152,7 @@ We use angular as our develop environment: we work on a our personal computers a
 
 We still learning how to work with angular and how to connect with the database and take out the information. We continue study how to do all those things and hopefully stay attach to the time that has giving to this project.
 
-## Next [iter2- Corrections](https://github.com/ayeletda/TenPartners/wiki/iter2-FeatureX) Planning
+## Next [iter2- Corrections](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections) Planning
 In the next iteration, we will fix the screens:
 <ul>
 <li>Submitted projects</li>
