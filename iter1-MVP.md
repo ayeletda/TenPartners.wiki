@@ -94,7 +94,7 @@ However, we didn’t manage to make the planned points into this iteration:
 
 In addition, as it seems, we gonna need re-doing few things (more in the rest of the iteration).
 
-Moreover, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries), we are going to change our designed in accordance to the changing requests of the client.
+Moreover, as we have described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary), we are going to change our designed in accordance to the changing requests of the client.
 
 **What worked good and what worked less good this iteration:**
 
