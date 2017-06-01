@@ -106,7 +106,7 @@ So far our team works phenomenal. We are all work together as one in the develop
 
 What worked less good its that each one of us designed in a completely different way from the others, we agreed to improve that and change the way of work and designed together so that everyone could agree on the designing style. 
 
-**Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summaries](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summaries) that some of the things that were done at this iteration we must repeat in the next one.
+**Project progress:**  to stick on schedule and tasks, we will need to update all the iterations and accomplish more in each iteration. Even though we accomplished most of the valuate points we had planned you can see in [our meeting summary](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary) that some of the things that were done at this iteration we must repeat in the next one.
 
 **The screens in the end of this iteration:**
 
