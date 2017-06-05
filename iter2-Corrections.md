@@ -19,7 +19,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 #### Total Estimation
 
-Two weeks.
+Three weeks.
 
 #### Screen shots
 
@@ -29,8 +29,8 @@ Project Management Board - Iter2 - start:
 
 
 Project Management Board - Iter2 - fin:
-### להוסיף בסוף
 
+![](http://www.up2me.co.il/images/78862885.jpg)
 
 ## Documentation
 
