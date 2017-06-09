@@ -2,7 +2,7 @@
 
 ## Iteration Goals
 
-In this iteration we Add the Functionality of:
+In this iteration we adding the Functionality of:
 <ul>
 <li>US10. Get project time alert</li>
 <li>US11. Deleting a project after two weeks</li>
