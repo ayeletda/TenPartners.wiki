@@ -27,7 +27,6 @@ Project Management Board - Iter2 - start:
 
 ![](http://www.up2me.co.il/images/70336176.jpg)
 
-
 Project Management Board - Iter2 - fin:
 
 ![](http://www.up2me.co.il/images/78862885.jpg)
@@ -38,12 +37,42 @@ Project Management Board - Iter2 - fin:
 
 [sequence-diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#behaviour--sequence-andor-state-diagrams)
 
-## Meeting Summaries
+[User Manual](https://github.com/ayeletda/TenPartners/wiki/user-manual)
+
+[Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
+
+## Meeting Summary
 
 ## Retrospective
 
-### חסר- צריך להשלים...
+[Iter1 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#screen-shots)
 
+As we described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary), we changed our design it in accordance to the changing requests of the client.
+
+We re-designed most of the screens, meaning we accomplish the point and fixed the screens:
+<ul>
+<li>Submitted projects</li>
+<li>Voting to projects</li>
+<li>My projects</li>
+<li>Master DB</li>
+<li>Submit project</li>
+</ul>
+
+Likewise we added functionality- when you click the project on the board or voting page, the relevant information has been open only for the specific project whom we clicked.
+
+#### What worked good and what worked less good this iteration:
+
+This time around we learned from past mistakes and we worked together, syncing  over our tasks. We realized that working like that is better and effective and we truly happier from the result of this iteration.
+
+Our team still works phenomenal. We are all work together as one in the develop. We have a whattsapp group and we get together, face to face.
+
+What worked less good this time was founding the time to fit us all and so as for the client. In addition, when we thought we found the day that fitted us all, the meeting didn’t happened after all. We solve the problem by connecting the client and showing him what we wanted via mail.
+
+#### Project progress:
+
+To stick on schedule and tasks, we will need to continue and speed up and accomplishing as much as tasks as possible, even though we accomplished most of the valuate points we had planned.
+
+Now, we going to work on the functionality, on the connecting to database and the other things who remained to accomplish the app
 
 #### The screens in the end of this iteration:
 
@@ -72,7 +101,46 @@ Submit project:
 ![](http://www.up2me.co.il/images/56918152.jpg)
 
 
-### Process, Methods & Tools
+
+#### The exciting risks and the ways of dealing with them:
+
+The [risks table](https://github.com/ayeletda/TenPartners/wiki/sds#risk-management-1) is still valid.
+
+The risks that turned out as less relevant because the odds to excit are smaller than the 1st view are:
+
+#1. project's budgeted resources (like money) are not enough: our client made it clear in one of the meetings that we have the required budget to the app development and exciting.
+
+#5. A complicated user interface to use: the client demands were a friendly app that is comfortable as much as it can be  for the user.
+
+#7. One of the crew members leaves: consider the requirements of the project in this course, we knew beforehand that the risk is very low. now, that we are in a progress stage in the development, there’s none risks at all.
+
+The rest of the risks whom are in the table are still relevant and dealing ways are still the same as in the original bar:
+
+#2. The application doesn't meet the customer's requirements.
+
+#3. The customer change requirements.	
+
+#4. Lower application performance – Problems and mismatch as a result of the updated versions of operating systems.
+
+#6. Development time estimates were wrong.
+
+#8. The application doesn't handle with the load.
+
+#9. Lack of knowledge in software so that we can't implement features.
+
+#10. Unfamiliarity with the development environment.
+
+## Implementation of topics taught in the course:
+
+In Lecture 5 - Evaluation and planning, we have talked on few things that would assist us in this iteration: 
+<ul>
+<li>Presenting main scenario and doing something that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.</li>
+<li>We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organise for us the main scenarios and realise them better.</li>
+<li>We learned that choosing on what to work before preferring: because on our project the requirements are high and includes a lot function and details, what we learned in the lecture helped us realise according to the client preferences in which requirements its important to begin and what to do next, according to the project time.</li>
+<li>In additon, to realise the continuation of the activity and decide what are the actions that we gonna take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.</li>
+</ul>
+
+## Process, Methods & Tools
 
 We learned how to use farebase and storage our data, how to add a project and edit his data or delete it. 
 
