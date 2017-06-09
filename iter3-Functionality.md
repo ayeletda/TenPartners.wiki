@@ -41,6 +41,14 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 #### Screen shots
 
+Project Management Board - Iter3 - start:
+
+![](http://www.up2me.co.il/images/91082486.jpg)
+
+Project Management Board - Iter3 - fin:
+
+### להוסיף בסוף
+
 ## Documentation
 Relevant docs. diagrams
 
