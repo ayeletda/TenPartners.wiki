@@ -67,7 +67,7 @@ Project Management Board - Iter3 - fin:
 
 ## Implementation of topics taught in the course:
 
-#### Process, Methods & Tools
+## Process, Methods & Tools
 
 ## Next [[Iter1-MVP-XXX]] Planning
 In the next iteration we will do Testing to the software
