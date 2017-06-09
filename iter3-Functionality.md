@@ -1,33 +1,22 @@
 # Iteration 3
 
 ## Iteration Goals
-### מה שהיה במקור:
 
-Add the Functionality of:
+In this iteration we Add the Functionality of:
 <ul>
-<li>US5. Adding option to Fill out a project proposal form</li>
 <li>US10. Get project time alert</li>
 <li>US11. Deleting a project after two weeks</li>
 <li>US14. Adding to the administrator option to change the cost of the project</li>
 <li>US15. Adding to the administrator option to change the date of the project</li>
 <li>US16. Adding to the administrator option to delete a project</li>
+<li>US13. Viewing projects I own</li>
 </ul>
 
-### (צריך לסדר אבל בעיקרון מהאיטרציות הקודמות) עד כאן מה שהיה. מה שיש כרגע:
-
-Add the Functionality of:
+We should try as well to improve the functionality whom already partly work:
 <ul>
 <li>US2. Viewing other people suggestions</li>
 <li>US3. Viewing stuff suggestions</li>
 <li>US4. Viewing past projects in "TenPartners"</li>
-<li>US13. Viewing projects I own</li>
-
-<li>US5. Adding option to Fill out a project proposal form</li>
-<li>US10. Get project time alert</li>
-<li>US11. Deleting a project after two weeks</li>
-<li>US14. Adding to the administrator option to change the cost of the project</li>
-<li>US15. Adding to the administrator option to change the date of the project</li>
-<li>US16. Adding to the administrator option to delete a project</li>
 </ul>
 
 ## Team Roles
