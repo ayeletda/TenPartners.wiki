@@ -1,5 +1,42 @@
 # Iteration 2
 
+
+
+## Table of Contents
+
+[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#iteration-goals)
+
+[**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#team-roles)
+
+[**Task Management**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#task-management)
+
+:point_right: [links to issues and boards](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#links-to-issues-and-boards)
+
+:point_right: [Total Estimation](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#total-estimation)
+
+:point_right: [Screen shots](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#screen-shots)
+
+[**Documentation**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#documentation)
+
+[**Meeting Summary**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#meeting-summary)
+
+[**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#retrospective)
+
+:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration)
+
+:point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#project-progress)
+
+:point_right: [The screens in the end of this iteration](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#the-screens-in-the-end-of-this-iteration)
+
+:point_right: [The exciting risks and the ways of dealing with them](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-exciting-risks-and-the-ways-of-dealing-with-them)
+
+[**Implementation of topics taught in the course**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#implementation-of-topics-taught-in-the-course)
+
+[**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#process-methods--tools)
+
+[**Next iter3- Functionality Planning**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#next-iter2--functionality-planning)
+
+
 ## Iteration Goals
 In the next iteration, we fixing & adding the screens:
 <ul>
@@ -144,7 +181,7 @@ In Lecture 5 - Evaluation and planning, we have talked on few things that would 
 
 We learned how to use farebase and storage our data, how to add a project and edit his data or delete it. 
 
-## Next [Iter2- Functionality](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality) Planning
+## Next [Iter3- Functionality](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality) Planning
 
 ### צריך לסדר.. מה שהיה במקור:
 
