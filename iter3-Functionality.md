@@ -27,6 +27,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 
 #### Total Estimation
+Two days.
 
 #### Screen shots
 
@@ -39,13 +40,34 @@ Project Management Board - Iter3 - fin:
 ### להוסיף בסוף
 
 ## Documentation
-Relevant docs. diagrams
 
-## Meeting Summaries
+[deployment-diagram](https://github.com/ayeletda/TenPartners/wiki/sds#deployment-diagram)
+
+[sequence-diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#behaviour--sequence-andor-state-diagrams)
+
+[User Manual](https://github.com/ayeletda/TenPartners/wiki/user-manual)
+
+[Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
+
+## Meeting Summary
 
 ## Retrospective
 
-### Process, Methods & Tools
+[Iter3 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#screen-shots)
+
+### חסר..
+
+#### What worked good and what worked less good this iteration:
+
+#### Project progress:
+
+#### The screens in the end of this iteration:
+
+#### The exciting risks and the ways of dealing with them:
+
+## Implementation of topics taught in the course:
+
+#### Process, Methods & Tools
 
 ## Next [[Iter1-MVP-XXX]] Planning
 In the next iteration we will do Testing to the software
