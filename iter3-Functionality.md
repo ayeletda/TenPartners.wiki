@@ -45,6 +45,8 @@ Project Management Board - Iter3 - fin:
 
 [sequence-diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#behaviour--sequence-andor-state-diagrams)
 
+[CRC Cards & Class Diagrams](https://github.com/ayeletda/TenPartners/wiki/sds#crc-cards--class-diagrams)
+
 [User Manual](https://github.com/ayeletda/TenPartners/wiki/user-manual)
 
 [Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
