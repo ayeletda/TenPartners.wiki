@@ -82,7 +82,7 @@ Project Management Board - Iter2 - fin:
 
 ## Retrospective
 
-[Iter1 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#screen-shots)
+[Iter2 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#screen-shots)
 
 As we described [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary), we changed our design it in accordance to the changing requests of the client.
 
