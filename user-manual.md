@@ -20,14 +20,14 @@ password: 1
 
 The app has five pages for user and four pages for the admin:
 
-for the user:
+For the user:
 - board
 - voting - home
 - my projects
 - submited project
 - db
 
-for the admin:
+For the admin:
 - submited project
 - db
 - add user
