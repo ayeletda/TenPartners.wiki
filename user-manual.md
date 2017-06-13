@@ -18,10 +18,20 @@ mail address: 1
 
 password: 1
 
-The app has three main pages:
+The app has five pages for user and four pages for the admin:
+
+for the user:
 - board
-- voting
+- voting - home
 - my projects
+- submited project
+- db
+
+for the admin:
+- submited project
+- db
+- add user
+- user management
 
 **Board**: the suggested projects that no tenmember has yes taken charge of. You can choose projects to manage.
 
