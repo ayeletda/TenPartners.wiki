@@ -80,6 +80,8 @@ Project Management Board - Iter2 - fin:
 
 ## Meeting Summary
 
+The client approved our recent screens.
+
 ## Retrospective
 
 [Iter2 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#screen-shots)
