@@ -139,8 +139,8 @@ As it seems for the moment, we valued the time correctly, and we could finish th
 
 We have study carefully how to mange our database and how to take the data from it in the right way.
 
-## Next [[Iter4-Tests]] Planning
+## Next [Iter4-Tests](https://github.com/ayeletda/TenPartners/wiki/iter4-Tests) Planning
 
 In the next iteration we will do Testing to the software (we will use gitHub and travis for that).
 
-If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [[here]].
+If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#meeting-summary).
