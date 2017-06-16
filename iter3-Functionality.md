@@ -85,9 +85,23 @@ In addition, we continued and do the upcoming things, whom we thought that we wo
 
 Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more... Plus, because he isn't a part from a specific community but an admin, we decided by our own idea to creat a special enter for the admin, a kind of different application.
 
-#### Copy of the pages whom only will open for the added admin:
+#### Copy of the pages whom only will open for the admin:
 
-## להוסיף
+Manage communities:
+
+![](http://www.up2me.co.il/images/7953796.jpg)
+
+Add user:
+
+![](http://www.up2me.co.il/images/46109716.jpg)
+
+Master DB:
+
+![](http://www.up2me.co.il/images/53898332.jpg)
+
+Submit project:
+
+![](http://www.up2me.co.il/images/41363094.jpg)
 
 #### What worked good and what worked less good this iteration:
 
