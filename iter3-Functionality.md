@@ -58,7 +58,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ## Task Management
 
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+#### links to [issues](https://github.com/ayeletda/TenPartners/issues) and [boards](https://github.com/ayeletda/TenPartners/projects/1).
 
 #### Total Estimation
 Twelve days.
