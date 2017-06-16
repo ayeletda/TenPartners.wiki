@@ -1,7 +1,6 @@
 # Iteration 3
 
 ## Iteration Goals
-
 In this iteration we adding the Functionality of:
 <ul>
 <li>US10. Get project time alert</li>
@@ -27,10 +26,9 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 
 #### Total Estimation
-Two days.
+Twelve days.
 
 #### Screen shots
-
 Project Management Board - Iter3 - start:
 
 ![](http://www.up2me.co.il/images/91082486.jpg)
@@ -52,7 +50,6 @@ Project Management Board - Iter3 - fin:
 [Developers Manual](https://github.com/ayeletda/TenPartners/wiki/developers-manual)
 
 ## Meeting Summary
-
 Summary of the meeting with the client:
 
 This time around, our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
@@ -90,17 +87,46 @@ Likewise, when we started to over doing the functionalities of our application, 
 
 #### Copy of the pages whom only will open for the added admin:
 
+## להוסיף
+
 #### What worked good and what worked less good this iteration:
+
+This time around, we worked really good in this iteration: we worked together, all of us and all the time, it's possible to see the results who matchs accordingly.
+
+There isn't anything that haven't worked in this iteration.
 
 #### Project progress:
 
-#### The screens in the end of this iteration:
+The progress is clearly well indeed- we finished all the functionalities we have planned and much more.
+
+There are still a few small things that are not at all certain, because the next iteration is mostly check ups
 
 #### The exciting risks and the ways of dealing with them:
 
+The changes in risks from what we wrote [here](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#the-exciting-risks-and-the-ways-of-dealing-with-them):
+
+#2. The application doesn't meet the customer's requirements-
+
+In the last meeting with the client, it's seems that the risks becomes more and more low with time, because the client is very pleased and he even said directly that we have mange to work by his requires.
+
+#3. The customer change requirements-
+
+The client indeed changed the required. Although he changed his requires, we made it and succeed to manage the schedule in a way that we followed the requests in the time that was set for us.
+
+#6. Development time estimates were wrong-
+
+As it seems for the moment, we valued the time correctly, and we could finish the application in the deadline.
+
 ## Implementation of topics taught in the course:
+
+### לעשות
 
 ## Process, Methods & Tools
 
-## Next [[Iter1-MVP-XXX]] Planning
-In the next iteration we will do Testing to the software
+We have study carefully how to mange our database and how to take the data from it in the right way.
+
+## Next [[Iter4-Tests]] Planning
+
+In the next iteration we will do Testing to the software (we will use gitHub and travis for that).
+
+If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [[here]].
