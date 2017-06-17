@@ -168,7 +168,10 @@ As it seems for the moment, we valued the time correctly, and we could finish th
 
 ## Implementation of topics taught in the course:
 
-### לעשות
+During the course, we learned about configuration control and how to handle the code.
+Because we work as a group, each one of us updates the code through his computer, and we had to learn to manage and prevent work related conflict issues.
+
+The things we have learned have helped us and we are properly managing our code in git.
 
 ## Process, Methods & Tools
 
