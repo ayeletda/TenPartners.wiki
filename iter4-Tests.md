@@ -20,7 +20,7 @@ Two weeks.
 #### Screen shots
 
 Project Management Board - Iter4 - start:
-![]()
+![](http://www.up2me.co.il/images/65808721.jpg)
 
 Project Management Board - Iter4 - fin:
 ![]()
