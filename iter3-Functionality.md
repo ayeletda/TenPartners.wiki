@@ -70,7 +70,7 @@ Project Management Board - Iter3 - start:
 
 Project Management Board - Iter3 - fin:
 
-### להוסיף בסוף
+![](http://www.up2me.co.il/images/85777577.jpg)
 
 ## Documentation
 
