@@ -121,7 +121,7 @@ Login:
 
 Voting in progress:
 
-![](http://www.up2me.co.il/images/49971532.jpg)
+![](https://github.com/Avia-Cheriker/pics-for-project/blob/master/%E2%80%8F%E2%80%8F%D7%9C%D7%9B%D7%99%D7%93%D7%94.JPG)
 
 My projects:
 
