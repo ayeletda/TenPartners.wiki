@@ -143,41 +143,19 @@ Submit project:
 
 #### The exciting risks and the ways of dealing with them:
 
-The [risks table](https://github.com/ayeletda/TenPartners/wiki/sds#risk-management-1) is still valid.
+The odds are still identical to what we wrote [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-exciting-risks-and-the-ways-of-dealing-with-them).
 
-The risks that turned out as less relevant because the odds to excit are smaller than the 1st view are:
+Unfortunately, at this iteration we dealing mostly with the next risk-
 
-#1. project's budgeted resources (like money) are not enough: our client made it clear in one of the meetings that we have the required budget to the app development and exciting.
+#3. The customer change requirements.
 
-#5. A complicated user interface to use: the client demands were a friendly app that is comfortable as much as it can be  for the user.
-
-#7. One of the crew members leaves: consider the requirements of the project in this course, we knew beforehand that the risk is very low. now, that we are in a progress stage in the development, there’s none risks at all.
-
-The rest of the risks whom are in the table are still relevant and dealing ways are still the same as in the original bar:
-
-#2. The application doesn't meet the customer's requirements.
-
-#3. The customer change requirements.	
-
-#4. Lower application performance – Problems and mismatch as a result of the updated versions of operating systems.
-
-#6. Development time estimates were wrong.
-
-#8. The application doesn't handle with the load.
-
-#9. Lack of knowledge in software so that we can't implement features.
-
-#10. Unfamiliarity with the development environment.
+Our client Indeed changed the requests. We will try to deal with that risk by fixing all we were requested in short time period so we could still achive all our goals in time- we already met and decide on the continuation of thw work according to the current situation.
 
 ## Implementation of topics taught in the course:
 
-In Lecture 5 - Evaluation and planning, we have talked on few things that would assist us in this iteration: 
-<ul>
-<li>Presenting main scenario and doing something that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project.</li>
-<li>We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organise for us the main scenarios and realise them better.</li>
-<li>We learned that choosing on what to work before preferring: because on our project the requirements are high and includes a lot function and details, what we learned in the lecture helped us realise according to the client preferences in which requirements its important to begin and what to do next, according to the project time.</li>
-<li>In additon, to realise the continuation of the activity and decide what are the actions that we gonna take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.</li>
-</ul>
+In addition to what we described in this section at the [previous iteration](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#implementation-of-topics-taught-in-the-course) who also relevant in this one, during the course we learned about the risks that happened to us exactly as we learned them. 
+
+We were aware of the fact that the risk might happen, therefore we consider the fact that unexpected things would delay the work.
 
 ## Process, Methods & Tools
 
