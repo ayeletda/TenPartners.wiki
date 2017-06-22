@@ -34,7 +34,7 @@
 
 [**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#process-methods--tools)
 
-[**Next iter3- Functionality Planning**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#next-iter2--functionality-planning)
+[**Next iter3+4 Functionality & Main admin & Tests Planning**](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#next-iter2--Functionality-&-Main-admin-&-Tests-planning)
 
 
 ## Iteration Goals
@@ -161,7 +161,7 @@ We were aware of the fact that the risk might happen, therefore we consider the 
 
 We learned how to use farebase and storage our data, how to add a project and edit his data or delete it. 
 
-## Next [Iter3- Functionality](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality) Planning
+## Next [Iter3+4- Functionality & Main admin & Tests](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests) Planning
 
 In the next iteration we will Add the Functionality of:
 <ul>
