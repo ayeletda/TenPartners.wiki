@@ -179,3 +179,5 @@ We should try as well to improve the functionality whom already partly work:
 <li>US3. Viewing stuff suggestions</li>
 <li>US4. Viewing past projects in "TenPartners"</li>
 </ul>
+
+We will also do Testing to the software (we will use gitHub and travis for that).
