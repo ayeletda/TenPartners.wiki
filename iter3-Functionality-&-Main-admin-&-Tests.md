@@ -3,7 +3,7 @@
 
 ## Table of Contents
 
-[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#iteration-goals)
+[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality-&-Main-admin-&-Tests#iteration-goals)
 
 [**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#team-roles)
 
