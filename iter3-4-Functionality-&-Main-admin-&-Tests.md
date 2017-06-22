@@ -3,37 +3,37 @@
 
 ## Table of Contents
 
-[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality-&-Main-admin-&-Tests#iteration-goals)
+[**Iteration Goals**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#iteration-goals)
 
-[**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#team-roles)
+[**Team Roles**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#team-roles)
 
-[**Task Management**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#task-management)
+[**Task Management**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#task-management)
 
-:point_right: [links to issues and boards](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#links-to-issues-and-boards)
+:point_right: [links to issues and boards](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#links-to-issues-and-boards)
 
-:point_right: [Total Estimation](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#total-estimation)
+:point_right: [Total Estimation](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#total-estimation)
 
-:point_right: [Screen shots](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#screen-shots)
+:point_right: [Screen shots](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#screen-shots)
 
-[**Documentation**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#documentation)
+[**Documentation**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#documentation)
 
-[**Meeting Summary**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#meeting-summary)
+[**Meeting Summary**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary)
 
-[**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#retrospective)
+[**Retrospective**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#retrospective)
 
-:point_right: [Copy of the pages whom only will open for the admin](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#copy-of-the-pages-whom-only-will-open-for-the-admin)
+:point_right: [Copy of the pages whom only will open for the admin](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#copy-of-the-pages-whom-only-will-open-for-the-admin)
 
-:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#what-worked-good-and-what-worked-less-good-this-iteration)
+:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Testswhat-worked-good-and-what-worked-less-good-this-iteration)
 
-:point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#project-progress)
+:point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#project-progress)
 
-:point_right: [The exciting risks and the ways of dealing with them](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#the-exciting-risks-and-the-ways-of-dealing-with-them)
+:point_right: [The exciting risks and the ways of dealing with them](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#the-exciting-risks-and-the-ways-of-dealing-with-them)
 
-[**Implementation of topics taught in the course**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#implementation-of-topics-taught-in-the-course)
+[**Implementation of topics taught in the course**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#implementation-of-topics-taught-in-the-course)
 
-[**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#process-methods--tools)
+[**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#process-methods--tools)
 
-[**Next iter4- Tests Planning**](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#next-iter4-tests-planning)
+[**Special things for the final iteration**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#Special-things-for-the-final-iteration)
 
 ## Iteration Goals
 In this iteration we adding the Functionality of:
@@ -53,6 +53,11 @@ We should try as well to improve the functionality whom already partly work:
 <li>US4. Viewing past projects in "TenPartners"</li>
 </ul>
 
+We will also do Testing to the software (we will use gitHub and travis for that).
+
+If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Test#meeting-summary).
+We also sets our aplication.
+
 ## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
 
@@ -61,16 +66,16 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 #### links to [issues](https://github.com/ayeletda/TenPartners/issues) and [boards](https://github.com/ayeletda/TenPartners/projects/1).
 
 #### Total Estimation
-Twelve days.
+four weeks.
 
 #### Screen shots
-Project Management Board - Iter3 - start:
+Project Management Board - Iter3+4 - start:
 
 ![](http://www.up2me.co.il/images/91082486.jpg)
 
-Project Management Board - Iter3 - fin:
+Project Management Board - Iter3+4 - fin:
 
-![](http://www.up2me.co.il/images/85777577.jpg)
+![](http://www.up2me.co.il/images/65808721.jpg)
 
 ## Documentation
 
@@ -89,7 +94,7 @@ Summary of the meeting with the client:
 
 This time around, our client deeply impressed. He saw the effort we put to achive the most in such a little time and complimented us about our seriousness and the significant progress since our last session.
 
-As we described in the [retrospective](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#retrospective), we added things that the client haven't required in the beginning. The client loved what we showed him and complimented us on our over thinking.
+As we described in the [retrospective](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#retrospective), we added things that the client haven't required in the beginning. The client loved what we showed him and complimented us on our over thinking.
 
 Through the meeting , an offer was suggested: to mange differently the entering of users to the application in different way which isn't username and password, but via Facebook, Google account or Linkdln and giving the users the ability to chose by themselves the wanted account without involving the the main admin so he would have to approve the account for the entrances.
 
@@ -99,7 +104,7 @@ Basicly, the client felt massive satisfied from the product we have shown to him
 
 ## Retrospective
 
-[Iter3 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#screen-shots)
+[Iter3 - Project Management Board](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#screen-shots)
 
 We have finished all the points we have planed , meaning we finished:
 <ul>
@@ -117,6 +122,8 @@ In addition, we continued and do the upcoming things, whom we thought that we wo
 <li>US3. Viewing stuff suggestions</li>
 <li>US4. Viewing past projects in "TenPartners"</li>
 </ul>
+
+And we had tested out aplication.
 
 Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more... Plus, because he isn't a part from a specific community but an admin, we decided by our own idea to creat a special enter for the admin, a kind of different application.
 
@@ -177,8 +184,4 @@ The things we have learned have helped us and we are properly managing our code 
 
 We have study carefully how to mange our database and how to take the data from it in the right way.
 
-## Next [Iter4-Tests](https://github.com/ayeletda/TenPartners/wiki/iter4-Tests) Planning
-
-In the next iteration we will do Testing to the software (we will use gitHub and travis for that).
-
-If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3-Functionality#meeting-summary).
+## Special things for the final iteration
