@@ -1,3 +1,27 @@
+## Table of Contents
+
+[**Team values and spirit**](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#team-values-and-spirit)
+
+[**Development process**](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#development-process)
+
+[**Project and course reflection**](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#project-and-course-reflection)
+
+:point_right: [Main lessons from this project](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#main-lessons-from-this-project)
+
+:point_right: [What worked well and what worked less good and what we will do differently next project](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#what-worked-well-and-what-worked-less-good-and-what-we-will-do-differently-next-project)
+
+:point_right: [Challenges we deal with](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#challenges-we-deal-with)
+
+:point_right: [Effect of risks management](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#effect-of-risks-management)
+
+:point_right: [Guest lectures](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#guest-lectures)
+
+:point_right: [Which tools were helpful and which less](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#which-tools-were-helpful-and-which-less)
+
+:point_right: [Working in front of the client](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#working-in-front-of-the-client)
+
+:point_right: [Future plans](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#future-plans)
+
 ## Team values and spirit
 
 As we described during the project, in the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) it was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-this-iteration) we worked excellently together and the results are shown.
