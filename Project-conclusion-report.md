@@ -20,8 +20,7 @@ With that, because we worked so well on iteration three and we accomplish all ou
 
 #### Main lessons from this project:
 
-1. Team work- as it's been describe [[here]], we learned how to work correctly as a team. In the beginning there were some difficulties but thanks to the course we learned how to mange correctly as a team and focussing on our mutual goal, succeed. We had our disagreements as expected but in the end we over come them all and we were all happy.
-
+1. Team work- as it's been describe [here](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#team-values-and-spirit), we learned how to work correctly as a team. In the beginning there were some difficulties but thanks to the course we learned how to mange correctly as a team and focussing on our mutual goal, succeed. We had our disagreements as expected but in the end we over come them all and we were all happy.
 We are glad that in addition to professional experiences we have gained from the project, we also gain team work experience that is important to us neither the less. 
 
 2. Working with the client- it's important neither the less of what we described above. Although in this project the client came to us with the idea and we haven't presented it to him and convinced him to invest in it, but we still gained experience in work in front of real clients.
@@ -53,9 +52,9 @@ We used managing versions in GitHub as we learned in the course, and etesting ou
 
 The tools that were lass helpful through the project were things like the blind typing that is less relevant to the project.
 
-####Working in front of the client:
+#### Working in front of the client:
 
-As we wrote [[here]] in section 2, the work in front of the client was meaningful and helpful.
+As we wrote [here](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#main-lessons-from-this-project) in section 2, the work in front of the client was meaningful and helpful.
 
 #### Future plans:
 
