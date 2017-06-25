@@ -185,3 +185,5 @@ The things we have learned have helped us and we are properly managing our code 
 We have study carefully how to mange our database and how to take the data from it in the right way.
 
 ## Special things for the final iteration
+
+[Project conclusion report](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report).
