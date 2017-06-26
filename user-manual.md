@@ -12,11 +12,11 @@ The site is password protected and only the ten members of the tenpartnership wi
 
 ### How to use the product?
 The first thing that you need to do after opening the site, is to log-in.
-Temporary, you have to do it using:
+You can log-in with your user name & password, or with Google, Twitter or Facebook.
 
-mail address: 1
+Login screen:
 
-password: 1
+![](http://www.up2me.co.il/images/55682670.png)
 
 The app has five pages for user and four pages for the admin:
 
@@ -25,13 +25,31 @@ For the user:
 - voting - home
 - my projects
 - submited project
-- db
+- DB
+
+![](http://www.up2me.co.il/images/4617376.png)
+
+![](http://www.up2me.co.il/images/4281646.png)
+
+![](http://www.up2me.co.il/images/4016679.png)
+
+![](http://www.up2me.co.il/images/27539400.png)
+
+![](http://www.up2me.co.il/images/40008843.png)
 
 For the admin:
 - submited project
-- db
+- DB
 - add user
 - user management
+
+![](http://www.up2me.co.il/images/41363094.jpg)
+
+![](http://www.up2me.co.il/images/53898332.jpg)
+
+![](http://www.up2me.co.il/images/46109716.jpg)
+
+![](http://www.up2me.co.il/images/7953796.jpg)
 
 **Board**: the suggested projects that no tenmember has yes taken charge of. You can choose projects to manage.
 
