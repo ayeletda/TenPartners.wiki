@@ -55,7 +55,7 @@ We should try as well to improve the functionality whom already partly work:
 
 We will also do Testing to the software (we will use gitHub and travis for that).
 
-If there would be spare time, we will add more functionalities that seems right to us, like manging differently login of users to the application in different way which isn't username and password, but via Facebook, Google account or Linkdln  (we talked about at the last meeting with the client [here] )(https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary).
+If there would be spare time, we will add more functionalities that seems right to us, like manging differently login of users to the application in different way which isn't username and password, but via Facebook, Google account or Linkdln  (we talked about at the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary)).
 We will also sets our aplication.
 
 ## Team Roles
@@ -132,6 +132,9 @@ In addition, we continued and do the upcoming things, whom we thought that we wo
 <li>Adding to the administrator option to change the date of the project - 5 points</li>
 <li>Adding to the administrator option to delete a project - 10 points</li>
 <li>Viewing projects I own - 15 points</li>
+
+
+
 
 
 Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more. In addition, the admin isn't a part from a specific community and therefore we decided by our own idea to creat a special enter for the admin, a kind of different application.
