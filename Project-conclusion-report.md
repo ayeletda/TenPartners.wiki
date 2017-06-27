@@ -24,7 +24,7 @@
 
 ## Team values and spirit
 
-As we described during the project, in the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) it was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-this-iteration) we worked excellently together and the results are shown.
+As we described during the project, in the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) it was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3-4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration) we worked excellently together and the results are shown.
 
 In general, we worked good as a team- we all worked together as co-workers on the project. All of us had the same interest- finishing the app in time, we made it and over come the hard times and risks while working on the project.
 
