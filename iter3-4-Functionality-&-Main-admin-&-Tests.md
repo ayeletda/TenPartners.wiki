@@ -55,7 +55,7 @@ We should try as well to improve the functionality whom already partly work:
 
 We will also do Testing to the software (we will use gitHub and travis for that).
 
-If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary).
+If there would be spare time, we will add more functionalities that seems right to us, like manging differently login of users to the application in different way which isn't username and password, but via Facebook, Google account or Linkdln  (we talked about at the last meeting with the client [here] )(https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary).
 We will also sets our aplication.
 
 ## Team Roles
@@ -123,7 +123,16 @@ In addition, we continued and do the upcoming things, whom we thought that we wo
 <li>US4. Viewing past projects in "TenPartners"</li>
 </ul>
 
-And we had tested out aplication.
+
+#### Points Summary:
+
+<li>Get project time alert - 5 points</li>
+<li>Deleting a project after two weeks - 10 points</li>
+<li>Adding to the administrator option to change the cost of the project - 5 points</li>
+<li>Adding to the administrator option to change the date of the project - 5 points</li>
+<li>Adding to the administrator option to delete a project - 10 points</li>
+<li>Viewing projects I own - 15 points</li>
+
 
 Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more. In addition, the admin isn't a part from a specific community and therefore we decided by our own idea to creat a special enter for the admin, a kind of different application.
 
@@ -145,7 +154,6 @@ Submit project:
 
 ![](http://www.up2me.co.il/images/41363094.jpg)
 
-#### What worked good and what worked less good in this iteration:
 
 This time around, we worked really good in this iteration: we worked together, all of us and all the time, it's possible to see the results who matchs accordingly.
 
@@ -175,10 +183,11 @@ As it seems for the moment, we valued the time correctly, and we could finish th
 
 ## Implementation of topics taught in the course:
 
-During the course, we learned about configuration control and how to handle the code.
+1. During the course, we learned about configuration control and how to handle the code.
 Because we work as a group, each one of us updates the code through his computer, and we had to learn to manage and prevent work related conflict issues.
-
 The things we have learned have helped us and we are properly managing our code in git.
+
+2. Evaluation and planning (Lecture 5) - we have talked on few things that assisted us in this iteration: Presenting main scenario that the client could use and responding to: at our project, the evaluation we got was necessary and effective over the project. We have learned that in assignments, open wiki page and explaining about the main scenario we have done: this idea helped us to organize the main scenarios and realize them better. In addition, to realize the continuation of the activity and decide what are the actions that we are going to take if we won't make it to the all the requirements- what would be the new work rhythm and which of the requirements we could give up in case of need.
 
 ## Process, Methods & Tools
 
