@@ -36,7 +36,7 @@
 [**Special things for the final iteration**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#Special-things-for-the-final-iteration)
 
 ## Iteration Goals
-In this iteration we adding the Functionality of:
+In this iteration we adding functionality of:
 <ul>
 <li>US10. Get project time alert</li>
 <li>US11. Deleting a project after two weeks</li>
@@ -56,7 +56,7 @@ We should try as well to improve the functionality whom already partly work:
 We will also do Testing to the software (we will use gitHub and travis for that).
 
 If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Test#meeting-summary).
-We also sets our aplication.
+We will also sets our aplication.
 
 ## Team Roles
 Our team is dynamic and issues are assigned on "as needed"-basis.
@@ -125,7 +125,7 @@ In addition, we continued and do the upcoming things, whom we thought that we wo
 
 And we had tested out aplication.
 
-Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more... Plus, because he isn't a part from a specific community but an admin, we decided by our own idea to creat a special enter for the admin, a kind of different application.
+Likewise, when we started to over doing the functionalities of our application, we realised that it's for the best to have main admin (probably, our client himself) that he will have different pages from the rest of the users- for example: singing users, uploading projects to the main DB and more. In addition, the admin isn't a part from a specific community and therefore we decided by our own idea to creat a special enter for the admin, a kind of different application.
 
 #### Copy of the pages whom only will open for the admin:
 
@@ -145,7 +145,7 @@ Submit project:
 
 ![](http://www.up2me.co.il/images/41363094.jpg)
 
-#### What worked good and what worked less good this iteration:
+#### What worked good and what worked less good in this iteration:
 
 This time around, we worked really good in this iteration: we worked together, all of us and all the time, it's possible to see the results who matchs accordingly.
 
