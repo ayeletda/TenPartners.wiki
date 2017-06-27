@@ -23,7 +23,7 @@
 
 :point_right: [Copy of the pages whom only will open for the admin](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#copy-of-the-pages-whom-only-will-open-for-the-admin)
 
-:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Testswhat-worked-good-and-what-worked-less-good-this-iteration)
+:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration)
 
 :point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#project-progress)
 
@@ -33,7 +33,7 @@
 
 [**Process, Methods & Tools**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#process-methods--tools)
 
-[**Special things for the final iteration**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#Special-things-for-the-final-iteration)
+[**Special things for the final iteration**](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#special-things-for-the-final-iteration)
 
 ## Iteration Goals
 In this iteration we adding functionality of:
@@ -55,7 +55,7 @@ We should try as well to improve the functionality whom already partly work:
 
 We will also do Testing to the software (we will use gitHub and travis for that).
 
-If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Test#meeting-summary).
+If there would be spare time, we will add more functionalities that seems right to us, like the login thing that we talked about in the last meeting with the client [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#meeting-summary).
 We will also sets our aplication.
 
 ## Team Roles
@@ -75,7 +75,7 @@ Project Management Board - Iter3+4 - start:
 
 Project Management Board - Iter3+4 - fin:
 
-![](http://www.up2me.co.il/images/65808721.jpg)
+![](http://www.up2me.co.il/images/40276164.png)
 
 ## Documentation
 
