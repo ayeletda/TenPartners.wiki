@@ -23,7 +23,7 @@
 
 :point_right: [Copy of the pages whom only will open for the admin](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#copy-of-the-pages-whom-only-will-open-for-the-admin)
 
-:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration)
+:point_right: [What worked good and what worked less good this iteration](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-this-iteration)
 
 :point_right: [Project progress](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#project-progress)
 
@@ -157,7 +157,7 @@ Submit project:
 
 ![](http://www.up2me.co.il/images/41363094.jpg)
 
-#### What worked good and what worked less good in this iteration:
+#### What worked good and what worked less good this iteration:
 
 This time around, we worked really good in this iteration: we worked together, all of us and all the time, it's possible to see the results who matchs accordingly.
 
