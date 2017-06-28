@@ -157,6 +157,7 @@ Submit project:
 
 ![](http://www.up2me.co.il/images/41363094.jpg)
 
+#### What worked good and what worked less good this iteration:
 
 This time around, we worked really good in this iteration: we worked together, all of us and all the time, it's possible to see the results who matchs accordingly.
 
