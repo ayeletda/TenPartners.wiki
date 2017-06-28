@@ -26,7 +26,7 @@
 
 As we described during the project, at the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) our tean didn't work us a team and therefore our products were Stylized
 diffrently. According to that, our client was not pleased with the final products we had in the first iteration. We learned from this and at the second iteration we we already worked as a team and updated each other.
-at the beginning, teamwork was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3-4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration) we worked excellently together and the results are shown.
+at the beginning, teamwork was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3-4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-this-iteration) we worked excellently together and the results are shown.
 
 In general, we worked good as a team- we all worked together as co-workers on the project. All of us had the same interest- finishing the app in time, we made it and over come the hard times and risks while working on the project.
 
