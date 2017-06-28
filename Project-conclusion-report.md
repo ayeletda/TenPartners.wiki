@@ -24,7 +24,9 @@
 
 ## Team values and spirit
 
-As we described during the project, in the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) it was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3-4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration) we worked excellently together and the results are shown.
+As we described during the project, at the [beginning](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-worked-good-and-what-worked-less-good-this-iteration) our tean didn't work us a team and therefore our products were Stylized
+diffrently. According to that, our client was not pleased with the final products we had in the first iteration. We learned from this and at the second iteration we we already worked as a team and updated each other.
+at the beginning, teamwork was hard and we had to learn how to work as a team and [afterwords](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#what-worked-good-and-what-worked-less-good-this-iteration) our team work had improved and at the [end](https://github.com/ayeletda/TenPartners/wiki/iter3-4-Functionality-&-Main-admin-&-Tests#what-worked-good-and-what-worked-less-good-in-this-iteration) we worked excellently together and the results are shown.
 
 In general, we worked good as a team- we all worked together as co-workers on the project. All of us had the same interest- finishing the app in time, we made it and over come the hard times and risks while working on the project.
 
@@ -59,12 +61,17 @@ You can see [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#what-w
 #### Challenges we deal with:
 
 As you can see [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#meeting-summary), the main challenge that we deal with was the changing requests from the client. 
+Because of the changing requests a complete iteration was wasted and a huge gap was created between the goals we were supposed to achieve and the goals we actually achieved. Therefore, in the next iterations we had to invest a lot and run against time in order to narrow this gap.
 
-Plus, we had to deal with the fact that everything was new to us- it's the first application we developing. We learned how to organise the work steps in right way and value the timing of everything, how to handle in front of the client, team work and even learning new language by ourselves.
+In addition, we had to deal with the fact that everything was new to us - it's the first application we developing. We learned how to organise the work steps in right way and value the timing of everything, how to handle in front of the client, team work and even learning new language by ourselves.
 
 #### Effect of risks management:
 
 You can see [here](https://github.com/ayeletda/TenPartners/wiki/iter1-MVP#the-exciting-risks-and-the-ways-of-dealing-with-them), [here](https://github.com/ayeletda/TenPartners/wiki/iter2-Corrections#the-exciting-risks-and-the-ways-of-dealing-with-them) and [here](https://github.com/ayeletda/TenPartners/wiki/iter3+4-Functionality-&-Main-admin-&-Tests#the-exciting-risks-and-the-ways-of-dealing-with-them).
+
+Risk management has led us to plan ahead and take action many times in order to reduce the chances that risk will indeed occur.
+We plan the time according to the most relevant risks, so that in the event that risk occurs, we will know how to handle it and adjust our time to treat it.
+Risk management helped us prepare for an expected future of the project and put us in proportion to the difficulties created during the project.
 
 #### Guest lectures:
 
@@ -79,6 +86,9 @@ The tools that were lass helpful through the project were things like the blind 
 #### Working in front of the client:
 
 As we wrote [here](https://github.com/ayeletda/TenPartners/wiki/Project-conclusion-report#main-lessons-from-this-project) in section 2, the work in front of the client was meaningful and helpful.
+At the end of each iteration, the customer received a kind of ready-made product and gave him reviews, which guided us more to his needs from the product and to the way he imagined the product.
+Sometimes working alongside the client was difficult, and in the first iterations, his reactions even led us to frustration. But finally, in the last two iterations, when we brought him a product that came closer to his requirements and surprised him when we brought him another layer in the app which he did not think about, we finally received good feedbacks and we began to feel the satisfaction of it.
+
 
 #### Future plans:
 
